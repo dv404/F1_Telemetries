@@ -1,0 +1,18 @@
+# Python / uv environments
+F1_telemetry/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Caches & OS files
+fastf1_cache/
+catboost_info/
+*.cache
+.DS_Store
+AUDIT_CHECKLIST.md

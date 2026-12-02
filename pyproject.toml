@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "f1-telemetry"
+version = "0.2.0"
+description = "Leakage-free Formula 1 race outcome, podium, winner, points, and qualifying prediction suite with FastF1 & Jolpica integration"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.2",
+    "numpy>=1.26",
+    "scikit-learn>=1.5",
+    "lightgbm>=4.5",
+    "xgboost>=2.1",
+    "catboost>=1.2",
+    "joblib>=1.4",
+    "scipy>=1.13",
+    "fastf1>=3.4",
+    "requests>=2.31",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+f1-build-features = "f1_telemetry.features:main"
+f1-sync = "f1_telemetry.sync:main"
+f1-train = "f1_telemetry.train:main"
+f1-predict = "f1_telemetry.predict:main"
+f1-telemetry = "f1_telemetry.telemetry:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
