@@ -355,7 +355,13 @@ def print_predictions(df: pd.DataFrame, title: str) -> None:
     print("-" * 108)
     for _, r in df.iterrows():
         q3 = f"{r['Predicted_Q3']:.3f}s" if pd.notna(r["Predicted_Q3"]) else "n/a"
-        grd = f"{r['Predicted_Grid']:.1f}" if mode == "pre_qualifying" else f"{int(round(r['Predicted_Grid']))}"
+        grid = r["Predicted_Grid"]
+        if pd.isna(grid):
+            grd = "n/a"
+        elif mode == "pre_qualifying":
+            grd = f"{grid:.1f}"
+        else:
+            grd = str(int(round(grid)))
         print(
             f"{r['Predicted_Rank']:<5}{r['driver_name']:<18}{r['constructor_name']:<16}"
             f"{grd:<10}{r['Predicted_Position']:<11.2f}{r['Predicted_Points']:<10.2f}"

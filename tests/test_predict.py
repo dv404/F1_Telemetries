@@ -11,6 +11,7 @@ from f1_telemetry.predict import (
     get_driver_id,
     load_reference_data,
     predict_race,
+    print_predictions,
 )
 
 
@@ -106,3 +107,33 @@ def test_pre_vs_post_qualifying_and_probability_coherence():
     q3_norris = post_df.loc[post_df["driver_name"] == "norris", "Predicted_Q3"].iloc[0]
     assert 85.0 < q3_norris < 91.0
     assert pd.isna(post_df.loc[post_df["driver_name"] == "rookie_prospect", "Predicted_Q3"].iloc[0])
+
+
+@pytest.mark.parametrize(
+    ("mode", "grid_header", "known_grid"),
+    [("post_qualifying", "Grid", "1"), ("pre_qualifying", "Exp.Grid", "1.0")],
+)
+def test_print_predictions_handles_missing_grid(capsys, mode, grid_header, known_grid):
+    common = {
+        "Prediction_Mode": mode,
+        "Predicted_Position": 2.0,
+        "Predicted_Points": 18.0,
+        "Podium_Prob": 0.8,
+        "Win_Prob": 0.4,
+        "Predicted_Q3": np.nan,
+    }
+    predictions = pd.DataFrame([
+        dict(common, Predicted_Rank=1, driver_name="norris",
+             constructor_name="McLaren", Predicted_Grid=1.0),
+        dict(common, Predicted_Rank=2, driver_name="verstappen",
+             constructor_name="Red Bull", Predicted_Grid=np.nan),
+    ])
+
+    print_predictions(predictions, "Test race")
+
+    lines = capsys.readouterr().out.splitlines()
+    assert any(line[39:49].strip() == grid_header for line in lines)
+    norris = next(line for line in lines if "norris" in line)
+    verstappen = next(line for line in lines if "verstappen" in line)
+    assert norris[39:49].strip() == known_grid
+    assert verstappen[39:49].strip() == "n/a"
