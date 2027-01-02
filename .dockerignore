@@ -1,0 +1,11 @@
+*
+!backend/
+!frontend/
+!data/
+!pyproject.toml
+!uv.lock
+**/__pycache__/
+**/*.egg-info/
+**/*.pyc
+**/.DS_Store
+**/.env*

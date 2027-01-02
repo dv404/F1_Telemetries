@@ -1,0 +1,33 @@
+name: Race workstation
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.12.9"
+      - run: uv sync --locked --extra dev --python 3.12
+      - run: .venv/bin/ruff check backend tests
+      - run: .venv/bin/ruff format --check backend tests
+      - run: node --input-type=module --check < frontend/app.js
+      - run: node --input-type=module --check < frontend/plot.js
+      - run: .venv/bin/pytest -q
+      - run: .venv/bin/f1-desk evaluate
+      - run: .venv/bin/f1-desk replay
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sequential-validation
+          path: |
+            .runtime/backtest.json
+            .runtime/replay-2026.json
+          include-hidden-files: true
+          retention-days: 14
+      - run: docker compose config --quiet
+      - run: docker build -t apex:test .

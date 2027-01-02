@@ -1,173 +1,95 @@
-# F1 Telemetry & Race Prediction Suite
+# APEX · F1 Telemetries
 
-A leakage-free Formula 1 machine learning pipeline and session telemetry toolkit covering **1950–2026** (77 seasons, 27,631 race entries). It predicts future Grands Prix in both **Pre-Qualifying** (before Saturday qualifying) and **Post-Qualifying** (with starting grid and Q1/Q2 times) modes using an ensemble of **LightGBM**, **XGBoost**, and **CatBoost** with race-level probability calibration.
+A local Python workstation for examining completed F1 sessions, forecasting qualifying and race results, and projecting both championships. The same car can be fast over one lap and uncompetitive over a stint. Apex therefore learns separate qualifying and race ratings, uses current-season form, and simulates the field together.
 
----
+## Repository map
 
-## Features
+- `frontend/` holds the five browser views, styling and chart renderer.
+- `backend/f1_telemetry/desk/` holds the HTTP server, forecasting models, data adapters, audit and replay.
+- `data/` contains the offline history, calendar, circuit geometry and normalized 2026 weekend evidence.
+- `tests/` covers model and API behavior.
+- `.runtime/` contains ignored snapshots and local reports. `.venv/` contains the isolated Python environment.
 
-- **Dual Prediction Modes**:
-  - **Pre-Qualifying (`pre_qualifying`)**: Predicts expected starting grid (`Predicted_Grid`), finishing order (`Predicted_Position`), championship points (`Predicted_Points`), podium probability (`Podium_Prob`), and race win probability (`Win_Prob`) using driver, constructor, teammate-relative, and circuit form before qualifying begins.
-  - **Post-Qualifying (`post_qualifying`)**: Incorporates actual starting grid, pit-lane start indicators, relative qualifying pace gaps (`q1_gap_pct`, `q2_gap_pct`, `q_best_gap_pct`), teammate grid deltas, and circuit overtaking difficulty, plus Q3 lap-time prediction (`Predicted_Q3` via `Q2 + Δ(Q3 - Q2)`).
-- **Strict Zero-Leakage Feature Engineering**:
-  - Every rolling, expanding, EWMA, teammate-delta, and circuit-history feature uses strict `shift(1)` prior-race causality sorted deterministically by `(year, round, raceId)`.
-  - Constructor form is aggregated per `(raceId, constructorId)` before shifting so teammates never leak intra-race results.
-  - Driver and constructor states are tracked independently, ensuring driver team transfers (e.g., Hamilton to Ferrari, Sainz to Williams) accurately pair the driver's skill profile with their new team's car performance.
-  - Era normalization (`finish_pct`, `grid_pct`, `points_modern`) aligns 1950s–2020s grid sizes and championship scoring systems.
-- **Race-Level Probability Calibration**:
-  - `Win_Prob` applies temperature-scaled per-race softmax so win probabilities across all entered cars sum to `100%`.
-  - `Podium_Prob` calibrates per-race logit offsets to expected podium count (`3.0`) and enforces `Podium_Prob >= Win_Prob`.
-- **Live Season Sync & FastF1 Telemetry**:
-  - `f1-sync` fetches completed race results, qualifying times, and sprint points from the [Jolpica-F1 API](https://api.jolpi.ca/ergast/f1) to keep `data/features.csv` up to date.
-  - `f1-telemetry` wraps [FastF1](https://docs.fastf1.dev/) for session weather, standings, fastest laps, pit stops, tire compounds, sector times, and race control messages.
+## Start on a Mac
 
----
+Run these commands from the repository root. Python 3.12 is the tested interpreter. The lockfile records the dependency resolution. The environment lives in `.venv` in this folder.
 
-## Model Evaluation & Benchmarks
-
-All models are evaluated strictly out-of-time using chronological splits (trained on **1950–2023**, tested on **2024–2026**, `n = 1,442` driver entries across **70 Grands Prix**), followed by per-season expanding-window cross-validation.
-
-### Post-Qualifying Holdout Performance (2024–2026, 70 Races)
-
-| Task | Model | Primary Metrics |
-| :--- | :--- | :--- |
-| **Win Probability** | Calibrated Ensemble (LGB + XGB + Cat) | **ROC-AUC `0.9650`** · PR-AUC `0.5975` · LogLoss `0.0930` · Brier `0.0274` |
-| **Podium Probability** | Calibrated Ensemble (LGB + XGB + Cat) | **ROC-AUC `0.9476`** · PR-AUC `0.7204` · LogLoss `0.1995` · Brier `0.0626` |
-| **Points Scored** | Ensemble (LGB + XGB + Cat) | **R² `0.6674`** · MAE `2.6186` · RMSE `4.1146` |
-| **Finish Position** | Ensemble (LGB + XGB + Cat) | **MAE `3.2007`** · RMSE `4.2356` · R² `0.4982` |
-| **Qualifying Q3 Time** | Delta `(Q3 - Q2)` Ensemble (MAE Loss) | **R² `0.9945`** · MAE `0.3712s` · Median AE `0.2352s` |
-
-### Race-Level Forecasting Metrics (2024–2026, 70 Races)
-
-| Mode | Spearman Rank Corr | Winner Top-1 Accuracy | Podium Top-3 Overlap | Top-10 Points Overlap |
-| :--- | :---: | :---: | :---: | :---: |
-| **Post-Qualifying Ensemble** | **`0.7017`** | **`58.57%`** | **`67.14%`** | **`79.43%`** |
-| **Pre-Qualifying Ensemble** (no grid/quali) | `0.6400` | `34.29%` | `55.24%` | `75.86%` |
-
-*(Pre-Qualifying expected grid prediction achieves MAE `3.0469` and R² `0.5602` on 2024–2026.)*
-
-### Expanding-Window Per-Season Validation (Post-Qualifying)
-
-| Season | Races | Finish MAE | Win ROC-AUC | Podium ROC-AUC | Spearman Corr | Winner Top-1 Acc | Podium Top-3 Overlap | Top-10 Overlap |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **2024** | 24 | `2.5775` | `0.9389` | `0.9410` | `0.7955` | `41.67%` | `65.28%` | `85.83%` |
-| **2025** | 24 | `3.3201` | `0.9802` | `0.9506` | `0.6423` | `62.50%` | `75.00%` | `75.00%` |
-| **2026** | 22 | `3.5040` | `0.9856` | `0.9482` | `0.6842` | `68.18%` | `62.12%` | `76.82%` |
-
----
-
-## Project Structure
-
-```text
-F1_Telemetries-main/
-├── pyproject.toml                  # Package metadata, dependencies, and CLI entrypoints
-├── README.md
-├── .gitignore
-├── data/
-│   ├── circuits.csv                # Circuit metadata & coordinates/altitude
-│   ├── constructors.csv            # Constructor reference table
-│   ├── drivers.csv                 # Driver reference table
-│   └── features.csv                # Prebuilt & synced race dataset (1950–2026, 27,631 rows)
-├── models/
-│   ├── finish_position.joblib      # Post-qualifying ensembles
-│   ├── points.joblib
-│   ├── podium.joblib
-│   ├── win.joblib
-│   ├── quali_q3.joblib             # Q2 + Δ(Q3-Q2) ensemble
-│   ├── metrics.json                # Holdout & expanding-window benchmark results
-│   ├── metadata.json               # Feature lists & training cutoff metadata
-│   └── pre_quali/                  # Dedicated pre-qualifying ensembles (incl. grid_position.joblib)
-├── src/
-│   └── f1_telemetry/
-│       ├── __init__.py
-│       ├── config.py               # Paths, scoring eras, 74 post-quali / 59 pre-quali / 16 Q3 features
-│       ├── features.py             # Ergast builder, enrichment, and post-last-race state engine
-│       ├── modeling.py             # Ensemble wrappers & race-level probability calibration
-│       ├── predict.py              # CLI & Python API for future-race prediction
-│       ├── sync.py                 # Jolpica-F1 API season updater
-│       ├── telemetry.py            # FastF1 session telemetry inspector
-│       └── train.py                # Chronological benchmarking & production training pipeline
-└── tests/
-    ├── test_features.py            # Leakage causality, pit-lane encoding & state-reset tests
-    ├── test_pipeline.py            # Saved artifact & out-of-sample metric gate tests
-    └── test_predict.py             # Entity resolution, team-transfer isolation & coherence tests
+```sh
+uv sync --locked --all-extras --python 3.12
+.venv/bin/f1-desk refresh
+.venv/bin/f1-desk serve
 ```
 
----
+Open [Apex](http://127.0.0.1:8765). Use Ctrl+C in the serving terminal to stop it. The core installation needs only `uv sync --locked`. The dev extra installs tests and linting. The live extra installs FastF1. No API keys, external model endpoint, database service or cloud subscription are required. The bundled data supports an offline first forecast. Use Refresh for current information and Data sources for the last successful check per provider.
 
-## Setup & Installation
+| View | How to read it |
+| --- | --- |
+| Dashboard | Choose a round. Inspect its circuit, weekend type, calendar date, weather outlook and top five race or pole probabilities. Completed rounds show results. The telemetry preview names the latest imported session, which can be at another venue. Read FIA decisions and Formula 1 headlines using the source switch. |
+| Telemetry | Select a completed session and two drivers. The plot compares their fastest recorded laps by elapsed seconds. Hover to compare speed, throttle, brake, gear and RPM. The table includes sectors, median clean pace, compounds, stint lengths and pit times. Track conditions are the final available reading. |
+| Predictions | The next race, lineup, available practice and Sprint timing, grid and conditions are selected automatically. The first screen shows the win and qualifying picks. Optional what-if controls at the bottom apply only to that race. |
+| Replay | Follow every 2026 prediction from the previous result through practice and the FIA grid. Select a venue to read pre-race updates. |
+| Championship | Read current points, expected totals, the 10th–90th percentile range, and the chance of winning each title. Points from completed races stay with the constructor that earned them. |
 
-This project uses [`uv`](https://docs.astral.sh/uv/) with Python 3.12. On macOS, LightGBM and XGBoost also require OpenMP (`brew install libomp`).
+A driver with the highest chance to win can have a worse average finish than a more consistent driver. Probabilities are simulation frequencies. A 25% favorite still loses three times in four under that model.
 
-```bash
-# 1. Create and populate the uv virtual environment
-uv venv F1_telemetry
-uv pip install --python F1_telemetry/bin/python -e ".[dev]"
+## Forecasting concepts
+
+- **Driver and car ratings** separate the driver’s form from the constructor’s performance. New results update both estimates. Circuit history adjusts them, with small samples weighted conservatively.
+- **Race-level ranking** uses softmax to turn driver scores into probabilities that sum to one across the field. Qualifying, the race before qualifying, and the race after the grid is set use separate sets of weights.
+- **Monte Carlo simulation** runs 5,000 possible race outcomes with variation in pace, rain, caution periods, tire wear, and pit stops. A driver's win probability is the fraction of simulations they win. Championship forecasts repeat the process across the remaining calendar and add points already earned.
+- **Walk-forward evaluation** issues a forecast, reveals the result, and updates the model before the next race. The replay compares picks before practice, after practice, and with the official grid. The Brier score measures how closely the full probability distribution matches the result. Lower is better.
+
+## Sources, imports and decisions
+
+- [Formula 1 season announcement](https://corp.formula1.com/2027-calendar-announced-with-10-sprint-events/) and [race schedule](https://www.formula1.com/en/racing/2027) supply the bundled 2027 fallback. [Jolpica](https://github.com/jolpica/jolpica-f1) supplies schedule, results, qualifying and sprint tables. A shorter 2027 response retains the fallback. Check for cancellations before treating future totals as final.
+- [Formula 1 directory](https://www.formula1.com/en/drivers) supplies provisional seats. A roster must have 20–26 unique entries with two per team. Without a valid directory, use the last cached field or the latest result. A directory can lag substitutions.
+- [OpenF1](https://openf1.org/docs/) supplies archived timing. Refresh checks the latest session and fills missing practice, qualifying and Sprint archives near race day. When several sessions have passed, import earlier practice or qualifying explicitly using the session key from the sessions endpoint. Run these commands while the app is stopped, then start it or refresh. Data providers can delay, throttle or withhold individual channels.
+
+```sh
+.venv/bin/f1-desk import-session 10014
+.venv/bin/f1-desk import-session 11436
 ```
 
-*(On macOS, run `brew install libomp` if `libomp.dylib` is not already installed.)*
+These are Bahrain 2025 and Abu Dhabi 2026. The page loads the first two traces and fetches other drivers on demand. Practice or qualifying must match the venue and fall within four days of the event. Cached race traces from another weekend are historical observations only.
 
----
+- [Open-Meteo](https://open-meteo.com/en/docs) supplies the next event's daily maximum precipitation probability, air temperature and wind inside 14 days. This is a daily proxy for the race window. Free public service terms apply to noncommercial use.
+- [FIA decisions](https://www.fia.com/documents/championships/fia-formula-one-world-championship-14) and [Formula 1 news](https://www.formula1.com/en/latest) are review feeds. A rumor can be tested with team pace gain. An official decision can be recorded in `.runtime/decision-2027-1.json` for round one. Use the target year and round. Restart or refresh to apply it to the weekend and season. Remove the decision file to revert. Example only:
 
-## Usage
-
-### 1. Predict a Future Race (CLI)
-
-Run a **pre-qualifying** prediction on the 22-car grid:
-
-```bash
-F1_telemetry/bin/f1-predict --circuit Suzuka --year 2027 --round 1
+```json
+{
+  "source": "Illustrative decision for testing",
+  "scenario": {"driver":"norris","penalty":3,"minimum_stops":2}
+}
 ```
 
-Or pass a JSON file of entries (with optional `grid`, `q1_sec`, `q2_sec` fields for **post-qualifying** mode):
+Optional `entries` replaces the entire round lineup with objects holding `id`, `team`, `name` and three-letter `code`. Use stable IDs from `/api/desk`. A `scenario.grid` is an array of all active IDs in order. Other fields include `rain` and `caution` in percent, `exclude`, `team`, `gain` between −1 and 1, and `stops` from 0 (automatic) to 3. A replacement or suspension applies only to the selected round. Never double-count a grid drop already included in an official grid.
 
-```bash
-F1_telemetry/bin/f1-predict --circuit Silverstone --year 2027 --round 12 --entries-json entries.json
+- [FastF1](https://docs.fastf1.dev/livetiming.html) is optional for timing during an active session. Run `.venv/bin/f1-desk live` in a second terminal. It requests the public unauthenticated feed. Availability can be partial or empty. The dashboard polls every five seconds and hides snapshots older than 60 seconds. No paid fallback is configured.
+- Circuit geometry is adapted from [Tomislav Bacinger's f1-circuits](https://github.com/bacinger/f1-circuits). See the [MIT notice](data/desk/circuits-license.md). This is an independent analysis project.
+
+## Validation and operations
+
+```sh
+.venv/bin/pytest -q
+.venv/bin/ruff check backend tests
+.venv/bin/ruff format --check backend tests
+.venv/bin/f1-desk evaluate --first 2024
+.venv/bin/f1-desk replay
 ```
 
-### 2. Predict via Python API
+The evaluation fits the ranker on earlier events, freezes those coefficients, predicts each subsequent race and then updates the ratings and form records. The real entry list is assumed known. The post-qualifying test uses recorded grids. The audit uses generic assumptions without archived practice, weather or news. Inspect `.runtime/backtest.json` for race picks, data fingerprint, version and timestamps.
 
-```python
-from f1_telemetry import predict_race, print_predictions
+| Development check, March 2024 through December 2026 | Outcome |
+| --- | --- |
+| Previous winner baseline | 19 / 71 |
+| Pre-qualifying race winner | 22 / 71 · 31.0% |
+| Grid-aware race winner | 40 / 71 · 56.3% |
+| First starter baseline | 42 / 71 · 59.2% |
+| Fastest recorded Q3 pick | 23 / 69 · 33.3% |
+| Field Brier score, pre / grid-aware | 0.840 / 0.614 |
 
-entries = [
-    {"driver": "norris", "constructor": "McLaren", "grid": 1, "q1_sec": 88.1, "q2_sec": 87.6},
-    {"driver": "verstappen", "constructor": "Red Bull", "grid": 2, "q1_sec": 88.3, "q2_sec": 87.7},
-    {"driver": "leclerc", "constructor": "Ferrari", "grid": 3, "q1_sec": 88.5, "q2_sec": 87.9},
-    {"driver": "hamilton", "constructor": "Ferrari", "grid": 4, "q1_sec": 88.6, "q2_sec": 88.1},
-]
+The grid baseline won the top-pick comparison in this results-only audit. In the separate 23-round development replay, the FIA-grid forecast picked 16 winners and the front starter won 15 times. Development decisions used this period. Reserve subsequent races for prospective evaluation. The Brier score sums squared probability errors across all drivers, then averages across races. Lower is better. Changing the draw count, seed, data, or input order can flip close picks.
 
-preds = predict_race(entries, circuit_name="Suzuka", target_year=2027, target_round=1)
-print_predictions(preds, "Suzuka 2027")
-```
+The app binds to loopback by default. `GET /health` checks readiness. `GET /api/desk?round=1` returns the snapshot. `POST /api/scenario/1` accepts JSON. `POST /api/refresh` checks providers with a three-minute cooldown. The dashboard requests a refresh every ten minutes while visible. Timing reads use `/api/live`, `/api/session/{key}` and `/api/trace/{key}/{number}`. Avoid concurrent CLI and browser refreshes. Keep the local decision files private.
 
-### 3. Sync New Race Results & Retrain
-
-```bash
-# Pull newly completed seasons/rounds from Jolpica-F1 API
-F1_telemetry/bin/f1-sync --seasons 2026 2027
-
-# Re-run chronological benchmarks and retrain production ensembles
-F1_telemetry/bin/f1-train
-```
-
-### 4. Inspect Session Telemetry via FastF1
-
-```bash
-F1_telemetry/bin/f1-telemetry --year 2023 --gp Monaco --session R
-```
-
-### 5. Run Tests
-
-```bash
-F1_telemetry/bin/pytest -v
-```
-
----
-
-## Tech Stack
-
-- **Data & Scientific Computing**: `pandas`, `numpy`, `scipy`
-- **Machine Learning**: `lightgbm`, `xgboost`, `catboost`, `scikit-learn`, `joblib`
-- **Telemetry & F1 Data**: `fastf1`, `requests` (Jolpica-F1 Ergast API)
-- **Testing & Packaging**: `pytest`, `uv`, `setuptools`
+Use `docker compose up --build` as an alternative local launch after stopping the Python server on port 8765. The image runs without root, uses a read-only root filesystem in Compose, and stores runtime snapshots in a separate named volume. Use the Refresh button inside the container deployment. The host's `.runtime` is separate. Stop with `docker compose down`. The workflow in `.github/workflows/checks.yml` runs verification and builds an image on push or pull request. The project targets a single local user. Cloud hosting would require a private ingress, TLS, authentication, storage and provider licensing review.

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#0b0d0e" />
+    <link rel="icon" href="data:," />
+    <title>Apex — Race intelligence</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="shell bar">
+        <a href="#dashboard" class="brand"><i></i>APEX</a>
+        <nav aria-label="Main navigation">
+          <a href="#dashboard">Dashboard</a><a href="#telemetry">Telemetry</a
+          ><a href="#forecast">Predictions</a><a href="#season">Championship</a
+          ><a href="#replay">Replay</a>
+        </nav>
+        <button id="sync">↻ &nbsp; Refresh</button>
+      </div>
+    </header>
+    <main class="shell">
+      <section class="head">
+        <div>
+          <div id="stamp"></div>
+          <h1 id="title">Race dashboard</h1>
+        </div>
+        <select id="event" aria-label="Grand Prix"></select>
+      </section>
+      <div id="message" role="status"></div>
+      <div id="page" aria-live="polite">Loading race data…</div>
+      <footer>
+        <span>APEX &nbsp; / &nbsp; INDEPENDENT F1 ANALYSIS</span
+        ><button id="health">Data sources ↗</button>
+      </footer>
+    </main>
+    <dialog id="sources">
+      <button id="close" aria-label="Close">×</button>
+      <h2>Data sources</h2>
+      <div id="feed"></div>
+    </dialog>
+  </body>
+</html>

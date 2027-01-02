@@ -1,0 +1,7125 @@
+[
+  {
+    "day": "2026-03-08",
+    "venue": "Melbourne",
+    "start": "2026-03-08T04:00:00+00:00",
+    "seats": {
+      "NOR": [
+        "norris",
+        "mclaren"
+      ],
+      "GAS": [
+        "gasly",
+        "alpine"
+      ],
+      "PER": [
+        "perez",
+        "cadillac"
+      ],
+      "ANT": [
+        "antonelli",
+        "mercedes"
+      ],
+      "ALO": [
+        "alonso",
+        "aston_martin"
+      ],
+      "LEC": [
+        "leclerc",
+        "ferrari"
+      ],
+      "STR": [
+        "stroll",
+        "aston_martin"
+      ],
+      "ALB": [
+        "albon",
+        "williams"
+      ],
+      "HUL": [
+        "hulkenberg",
+        "audi"
+      ],
+      "VER": [
+        "max_verstappen",
+        "red_bull"
+      ],
+      "LAW": [
+        "lawson",
+        "rb"
+      ],
+      "OCO": [
+        "ocon",
+        "haas"
+      ],
+      "LIN": [
+        "arvid_lindblad",
+        "rb"
+      ],
+      "COL": [
+        "colapinto",
+        "alpine"
+      ],
+      "HAM": [
+        "hamilton",
+        "ferrari"
+      ],
+      "BOR": [
+        "bortoleto",
+        "audi"
+      ],
+      "SAI": [
+        "sainz",
+        "williams"
+      ],
+      "HAD": [
+        "hadjar",
+        "red_bull"
+      ],
+      "RUS": [
+        "russell",
+        "mercedes"
+      ],
+      "BOT": [
+        "bottas",
+        "cadillac"
+      ],
+      "PIA": [
+        "piastri",
+        "mclaren"
+      ],
+      "BEA": [
+        "bearman",
+        "haas"
+      ]
+    },
+    "practice": {
+      "NOR": [
+        80.443,
+        81.163
+      ],
+      "GAS": [
+        81.071,
+        83.782
+      ],
+      "PER": [
+        84.397,
+        86.249
+      ],
+      "ANT": [
+        80.324,
+        81.219
+      ],
+      "ALO": [
+        82.72,
+        83.054
+      ],
+      "LEC": [
+        79.827,
+        79.935
+      ],
+      "ALB": [
+        81.664,
+        82.129
+      ],
+      "HUL": [
+        81.067,
+        81.716
+      ],
+      "VER": [
+        80.197,
+        81.973
+      ],
+      "LAW": [
+        80.89,
+        81.341
+      ],
+      "OCO": [
+        80.983,
+        82.453
+      ],
+      "LIN": [
+        80.838,
+        81.284
+      ],
+      "COL": [
+        81.413,
+        83.203
+      ],
+      "HAM": [
+        79.669,
+        80.407
+      ],
+      "BOR": [
+        80.459,
+        80.575
+      ],
+      "HAD": [
+        80.137,
+        81.311
+      ],
+      "RUS": [
+        79.053,
+        81.73
+      ],
+      "BOT": [
+        83.514,
+        84.429
+      ],
+      "PIA": [
+        80.087,
+        80.748
+      ],
+      "BEA": [
+        80.778,
+        81.129
+      ]
+    },
+    "practice_end": "2026-03-07T02:30:00+00:00",
+    "sprint": [],
+    "sprint_end": null,
+    "quali_start": "2026-03-07T05:00:00+00:00",
+    "quali_end": "2026-03-07T06:00:00+00:00",
+    "qualifying": [
+      "RUS",
+      "ANT",
+      "HAD",
+      "LEC",
+      "PIA",
+      "NOR",
+      "HAM",
+      "LAW",
+      "LIN",
+      "BOR",
+      "HUL",
+      "BEA",
+      "OCO",
+      "GAS",
+      "ALB",
+      "COL",
+      "ALO",
+      "PER",
+      "BOT"
+    ],
+    "grid": [
+      "RUS",
+      "ANT",
+      "HAD",
+      "LEC",
+      "PIA",
+      "NOR",
+      "HAM",
+      "LAW",
+      "LIN",
+      "BOR",
+      "HUL",
+      "BEA",
+      "OCO",
+      "GAS",
+      "ALB",
+      "COL",
+      "ALO",
+      "PER",
+      "BOT",
+      "VER",
+      "SAI",
+      "STR"
+    ],
+    "published": "2026-03-08T03:00:00+00:00",
+    "url": "https://www.fia.com/system/files/decision-document/2026_australian_grand_prix_-_final_starting_grid.pdf",
+    "sessions": [
+      11229,
+      11230
+    ],
+    "updates": [
+      {
+        "issued": "2026-03-08T02:55:00+00:00",
+        "title": "Doc 54 - Parts and parameters been replaced and or changed during Parc Ferm\u00e9",
+        "url": "https://www.fia.com/system/files/decision-document/2026_australian_grand_prix_-_parts_and_parameters_been_replaced_and_or_changed_during_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-03-08T01:25:00+00:00",
+        "title": "Doc 52 - New PU elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_australian_grand_prix_-_new_pu_elements_for_this_competition_1.pdf"
+      },
+      {
+        "issued": "2026-03-07T09:43:00+00:00",
+        "title": "Doc 48 - Final Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_australian_grand_prix_-_final_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-03-07T06:40:00+00:00",
+        "title": "Doc 38 - Provisional Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_australian_grand_prix_-_provisional_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-03-07T06:00:00+00:00",
+        "title": "Doc 34 - New PU elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_australian_grand_prix_-_new_pu_elements_for_this_competition_0.pdf"
+      },
+      {
+        "issued": "2026-03-06T01:34:00+00:00",
+        "title": "Doc 14 - New PU elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_australian_grand_prix_-_new_pu_elements_for_this_competition.pdf"
+      },
+      {
+        "issued": "2026-03-05T23:02:00+00:00",
+        "title": "Doc 9 - Car Presentation Submissions",
+        "url": "https://www.fia.com/system/files/decision-document/2026_australian_grand_prix_-_car_presentation_submissions.pdf"
+      },
+      {
+        "issued": "2026-03-05T06:33:00+00:00",
+        "title": "Doc 6 - Power Unit Information",
+        "url": "https://www.fia.com/system/files/decision-document/2026_australian_grand_prix_-_power_unit_information.pdf"
+      }
+    ]
+  },
+  {
+    "day": "2026-03-15",
+    "venue": "Shanghai",
+    "start": "2026-03-15T07:00:00+00:00",
+    "seats": {
+      "NOR": [
+        "norris",
+        "mclaren"
+      ],
+      "VER": [
+        "max_verstappen",
+        "red_bull"
+      ],
+      "BOR": [
+        "bortoleto",
+        "audi"
+      ],
+      "HAD": [
+        "hadjar",
+        "red_bull"
+      ],
+      "GAS": [
+        "gasly",
+        "alpine"
+      ],
+      "PER": [
+        "perez",
+        "cadillac"
+      ],
+      "ANT": [
+        "antonelli",
+        "mercedes"
+      ],
+      "ALO": [
+        "alonso",
+        "aston_martin"
+      ],
+      "LEC": [
+        "leclerc",
+        "ferrari"
+      ],
+      "STR": [
+        "stroll",
+        "aston_martin"
+      ],
+      "ALB": [
+        "albon",
+        "williams"
+      ],
+      "HUL": [
+        "hulkenberg",
+        "audi"
+      ],
+      "LAW": [
+        "lawson",
+        "rb"
+      ],
+      "OCO": [
+        "ocon",
+        "haas"
+      ],
+      "LIN": [
+        "arvid_lindblad",
+        "rb"
+      ],
+      "COL": [
+        "colapinto",
+        "alpine"
+      ],
+      "HAM": [
+        "hamilton",
+        "ferrari"
+      ],
+      "SAI": [
+        "sainz",
+        "williams"
+      ],
+      "RUS": [
+        "russell",
+        "mercedes"
+      ],
+      "BOT": [
+        "bottas",
+        "cadillac"
+      ],
+      "PIA": [
+        "piastri",
+        "mclaren"
+      ],
+      "BEA": [
+        "bearman",
+        "haas"
+      ]
+    },
+    "practice": {
+      "NOR": [
+        93.296,
+        97.454
+      ],
+      "VER": [
+        94.541,
+        99.24
+      ],
+      "BOR": [
+        94.828,
+        98.023
+      ],
+      "HAD": [
+        94.856,
+        100.014
+      ],
+      "GAS": [
+        94.676,
+        97.911
+      ],
+      "PER": [
+        99.2,
+        101.743
+      ],
+      "ANT": [
+        92.861,
+        96.162
+      ],
+      "ALO": [
+        95.856,
+        96.761
+      ],
+      "LEC": [
+        93.599,
+        95.125
+      ],
+      "STR": [
+        97.224,
+        98.245
+      ],
+      "ALB": [
+        95.48,
+        98.108
+      ],
+      "HUL": [
+        94.639,
+        96.128
+      ],
+      "LAW": [
+        94.773,
+        99.285
+      ],
+      "OCO": [
+        94.877,
+        97.501
+      ],
+      "LIN": [
+        97.896,
+        100.753
+      ],
+      "COL": [
+        94.947,
+        98.371
+      ],
+      "HAM": [
+        94.129,
+        94.617
+      ],
+      "SAI": [
+        95.679,
+        96.172
+      ],
+      "RUS": [
+        92.741,
+        96.252
+      ],
+      "BOT": [
+        96.057,
+        99.053
+      ],
+      "PIA": [
+        93.472,
+        96.197
+      ],
+      "BEA": [
+        94.426,
+        97.254
+      ]
+    },
+    "practice_end": "2026-03-13T04:30:00+00:00",
+    "sprint": [
+      "RUS",
+      "LEC",
+      "HAM",
+      "NOR",
+      "ANT",
+      "PIA",
+      "LAW",
+      "BEA",
+      "VER",
+      "OCO",
+      "GAS",
+      "SAI",
+      "BOR",
+      "COL",
+      "HAD",
+      "ALB",
+      "ALO",
+      "STR",
+      "PER",
+      "HUL",
+      "BOT",
+      "LIN"
+    ],
+    "sprint_end": "2026-03-14T04:00:00+00:00",
+    "quali_start": "2026-03-14T07:00:00+00:00",
+    "quali_end": "2026-03-14T08:00:00+00:00",
+    "qualifying": [
+      "ANT",
+      "RUS",
+      "HAM",
+      "LEC",
+      "PIA",
+      "NOR",
+      "GAS",
+      "VER",
+      "HAD",
+      "BEA",
+      "HUL",
+      "COL",
+      "OCO",
+      "LAW",
+      "LIN",
+      "BOR",
+      "SAI",
+      "ALB",
+      "ALO",
+      "BOT",
+      "STR",
+      "PER"
+    ],
+    "grid": [
+      "ANT",
+      "RUS",
+      "HAM",
+      "LEC",
+      "PIA",
+      "NOR",
+      "GAS",
+      "VER",
+      "HAD",
+      "BEA",
+      "HUL",
+      "COL",
+      "OCO",
+      "LAW",
+      "LIN",
+      "BOR",
+      "SAI",
+      "ALO",
+      "BOT",
+      "STR",
+      "PER"
+    ],
+    "published": "2026-03-15T06:00:00+00:00",
+    "url": "https://www.fia.com/system/files/decision-document/2026_chinese_grand_prix_-_final_starting_grid.pdf",
+    "sessions": [
+      11235,
+      11240,
+      11241
+    ],
+    "updates": [
+      {
+        "issued": "2026-03-15T05:50:00+00:00",
+        "title": "Doc 70 - Parts and parameters been replaced and or changed during Parc Ferm\u00e9",
+        "url": "https://www.fia.com/system/files/decision-document/2026_chinese_grand_prix_-_parts_and_parameters_been_replaced_and_or_changed_during_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-03-15T04:52:00+00:00",
+        "title": "Doc 69 - New PU elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_chinese_grand_prix_-_new_pu_elements_for_this_competition_2.pdf"
+      },
+      {
+        "issued": "2026-03-15T04:41:00+00:00",
+        "title": "Doc 68 - Infringement - Car 23 - Changes made during Parc Ferme",
+        "url": "https://www.fia.com/system/files/decision-document/2026_chinese_grand_prix_-_infringement_-_car_23_-_changes_made_during_parc_ferme_0.pdf"
+      },
+      {
+        "issued": "2026-03-15T04:00:00+00:00",
+        "title": "Doc 67 - Parc Ferm\u00e9 Issues",
+        "url": "https://www.fia.com/system/files/decision-document/2026_chinese_grand_prix_-_parc_ferme_issues_0.pdf"
+      },
+      {
+        "issued": "2026-03-14T10:20:00+00:00",
+        "title": "Doc 62 - Final Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_chinese_grand_prix_-_final_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-03-14T08:22:00+00:00",
+        "title": "Doc 57 - Provisional Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_chinese_grand_prix_-_provisional_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-03-14T07:24:00+00:00",
+        "title": "Doc 56 - New PU elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_chinese_grand_prix_-_new_pu_elements_for_this_competition_1.pdf"
+      },
+      {
+        "issued": "2026-03-14T01:56:00+00:00",
+        "title": "Doc 43 - Parts and Parameters been replaced and or changed during Sprint Parc Ferm\u00e9",
+        "url": "https://www.fia.com/system/files/decision-document/2026_chinese_grand_prix_-_parts_and_parameters_been_replaced_and_or_changed_during_sprint_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-03-14T01:53:00+00:00",
+        "title": "Doc 42 - Infringement - Car 23 - Changes made during Parc Ferme",
+        "url": "https://www.fia.com/system/files/decision-document/2026_chinese_grand_prix_-_infringement_-_car_23_-_changes_made_during_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-03-14T01:26:00+00:00",
+        "title": "Doc 41 - Parc Ferm\u00e9 Issues",
+        "url": "https://www.fia.com/system/files/decision-document/2026_chinese_grand_prix_-_parc_ferme_issues.pdf"
+      },
+      {
+        "issued": "2026-03-13T11:33:00+00:00",
+        "title": "Doc 37 - Final Sprint Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_chinese_grand_prix_-_final_sprint_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-03-13T08:38:00+00:00",
+        "title": "Doc 27 - Provisional Sprint Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_chinese_grand_prix_-_provisional_sprint_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-03-13T07:46:00+00:00",
+        "title": "Doc 22 - New PU elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_chinese_grand_prix_-_new_pu_elements_for_this_competition_0.pdf"
+      },
+      {
+        "issued": "2026-03-13T03:40:00+00:00",
+        "title": "Doc 15 - New PU elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_chinese_grand_prix_-_new_pu_elements_for_this_competition.pdf"
+      },
+      {
+        "issued": "2026-03-13T01:00:00+00:00",
+        "title": "Doc 10 - Car Presentation Submissions",
+        "url": "https://www.fia.com/system/files/decision-document/2026_chinese_grand_prix_-_car_presentation_submissions.pdf"
+      },
+      {
+        "issued": "2026-03-12T23:00:00+00:00",
+        "title": "Doc 9 - PU elements used per driver up to now",
+        "url": "https://www.fia.com/system/files/decision-document/2026_chinese_grand_prix_-_pu_elements_used_per_driver_up_to_now.pdf"
+      },
+      {
+        "issued": "2026-03-12T00:41:00+00:00",
+        "title": "Doc 2 - Power Unit Information",
+        "url": "https://www.fia.com/system/files/decision-document/2026_chinese_grand_prix_-_power_unit_information.pdf"
+      }
+    ]
+  },
+  {
+    "day": "2026-03-29",
+    "venue": "Suzuka",
+    "start": "2026-03-29T05:00:00+00:00",
+    "seats": {
+      "NOR": [
+        "norris",
+        "mclaren"
+      ],
+      "VER": [
+        "max_verstappen",
+        "red_bull"
+      ],
+      "BOR": [
+        "bortoleto",
+        "audi"
+      ],
+      "HAD": [
+        "hadjar",
+        "red_bull"
+      ],
+      "GAS": [
+        "gasly",
+        "alpine"
+      ],
+      "PER": [
+        "perez",
+        "cadillac"
+      ],
+      "ANT": [
+        "antonelli",
+        "mercedes"
+      ],
+      "ALO": [
+        "alonso",
+        "aston_martin"
+      ],
+      "LEC": [
+        "leclerc",
+        "ferrari"
+      ],
+      "STR": [
+        "stroll",
+        "aston_martin"
+      ],
+      "ALB": [
+        "albon",
+        "williams"
+      ],
+      "HUL": [
+        "hulkenberg",
+        "audi"
+      ],
+      "LAW": [
+        "lawson",
+        "rb"
+      ],
+      "OCO": [
+        "ocon",
+        "haas"
+      ],
+      "LIN": [
+        "arvid_lindblad",
+        "rb"
+      ],
+      "COL": [
+        "colapinto",
+        "alpine"
+      ],
+      "HAM": [
+        "hamilton",
+        "ferrari"
+      ],
+      "SAI": [
+        "sainz",
+        "williams"
+      ],
+      "RUS": [
+        "russell",
+        "mercedes"
+      ],
+      "BOT": [
+        "bottas",
+        "cadillac"
+      ],
+      "PIA": [
+        "piastri",
+        "mclaren"
+      ],
+      "BEA": [
+        "bearman",
+        "haas"
+      ]
+    },
+    "practice": {
+      "NOR": [
+        90.6,
+        90.889
+      ],
+      "VER": [
+        90.91,
+        91.556
+      ],
+      "BOR": [
+        91.0,
+        91.501
+      ],
+      "HAD": [
+        91.094,
+        93.313
+      ],
+      "GAS": [
+        91.082,
+        91.569
+      ],
+      "PER": [
+        92.54,
+        93.324
+      ],
+      "ANT": [
+        89.362,
+        89.929
+      ],
+      "ALO": [
+        93.529,
+        94.381
+      ],
+      "LEC": [
+        90.229,
+        90.491
+      ],
+      "STR": [
+        93.485,
+        94.411
+      ],
+      "ALB": [
+        91.733,
+        92.222
+      ],
+      "HUL": [
+        90.658,
+        91.326
+      ],
+      "LAW": [
+        91.097,
+        91.781
+      ],
+      "OCO": [
+        91.326,
+        92.369
+      ],
+      "LIN": [
+        91.288,
+        91.59
+      ],
+      "COL": [
+        91.759,
+        94.654
+      ],
+      "HAM": [
+        90.383,
+        90.874
+      ],
+      "SAI": [
+        91.829,
+        94.316
+      ],
+      "RUS": [
+        89.616,
+        89.918
+      ],
+      "BOT": [
+        92.503,
+        93.768
+      ],
+      "PIA": [
+        90.364,
+        90.546
+      ],
+      "BEA": [
+        91.558,
+        91.964
+      ]
+    },
+    "practice_end": "2026-03-28T03:30:00+00:00",
+    "sprint": [],
+    "sprint_end": null,
+    "quali_start": "2026-03-28T06:00:00+00:00",
+    "quali_end": "2026-03-28T07:00:00+00:00",
+    "qualifying": [
+      "ANT",
+      "RUS",
+      "PIA",
+      "LEC",
+      "NOR",
+      "HAM",
+      "GAS",
+      "HAD",
+      "BOR",
+      "LIN",
+      "VER",
+      "OCO",
+      "HUL",
+      "LAW",
+      "COL",
+      "SAI",
+      "ALB",
+      "BEA",
+      "PER",
+      "BOT",
+      "ALO",
+      "STR"
+    ],
+    "grid": [
+      "ANT",
+      "RUS",
+      "PIA",
+      "LEC",
+      "NOR",
+      "HAM",
+      "GAS",
+      "HAD",
+      "BOR",
+      "LIN",
+      "VER",
+      "OCO",
+      "HUL",
+      "LAW",
+      "COL",
+      "SAI",
+      "ALB",
+      "BEA",
+      "PER",
+      "BOT",
+      "ALO",
+      "STR"
+    ],
+    "published": "2026-03-29T04:00:00+00:00",
+    "url": "https://www.fia.com/system/files/decision-document/2026_japanese_grand_prix_-_final_starting_grid.pdf",
+    "sessions": [
+      11248,
+      11249
+    ],
+    "updates": [
+      {
+        "issued": "2026-03-29T03:52:00+00:00",
+        "title": "Doc 54 - Parts and Parameters been replaced and or changed during Parc Ferm\u00e9",
+        "url": "https://www.fia.com/system/files/decision-document/2026_japanese_grand_prix_-_parts_and_parameters_been_replaced_and_or_changed_during_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-03-28T10:13:00+00:00",
+        "title": "Doc 50 - Final Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_japanese_grand_prix_-_final_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-03-28T07:13:00+00:00",
+        "title": "Doc 45 - Provisional Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_japanese_grand_prix_-_provisional_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-03-28T03:16:00+00:00",
+        "title": "Doc 40 - New PU elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_japanese_grand_prix_-_new_pu_elements_for_this_competition_0.pdf"
+      },
+      {
+        "issued": "2026-03-27T02:42:00+00:00",
+        "title": "Doc 13 - New PU elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_japanese_grand_prix_-_new_pu_elements_for_this_competition.pdf"
+      },
+      {
+        "issued": "2026-03-27T00:02:00+00:00",
+        "title": "Doc 11 - Car Presentation Submissions",
+        "url": "https://www.fia.com/system/files/decision-document/2026_japanese_grand_prix_-_car_presentation_submissions.pdf"
+      },
+      {
+        "issued": "2026-03-26T23:07:00+00:00",
+        "title": "Doc 9 - PU elements used per driver up to now",
+        "url": "https://www.fia.com/system/files/decision-document/2026_japanese_grand_prix_-_pu_elements_used_per_driver_up_to_now.pdf"
+      },
+      {
+        "issued": "2026-03-26T00:49:00+00:00",
+        "title": "Doc 4 - Power Unit Information",
+        "url": "https://www.fia.com/system/files/decision-document/2026_japanese_grand_prix_-_power_unit_information.pdf"
+      }
+    ]
+  },
+  {
+    "day": "2026-05-03",
+    "venue": "Miami Gardens",
+    "start": "2026-05-03T17:00:00+00:00",
+    "seats": {
+      "NOR": [
+        "norris",
+        "mclaren"
+      ],
+      "VER": [
+        "max_verstappen",
+        "red_bull"
+      ],
+      "BOR": [
+        "bortoleto",
+        "audi"
+      ],
+      "HAD": [
+        "hadjar",
+        "red_bull"
+      ],
+      "GAS": [
+        "gasly",
+        "alpine"
+      ],
+      "PER": [
+        "perez",
+        "cadillac"
+      ],
+      "ANT": [
+        "antonelli",
+        "mercedes"
+      ],
+      "ALO": [
+        "alonso",
+        "aston_martin"
+      ],
+      "LEC": [
+        "leclerc",
+        "ferrari"
+      ],
+      "STR": [
+        "stroll",
+        "aston_martin"
+      ],
+      "ALB": [
+        "albon",
+        "williams"
+      ],
+      "HUL": [
+        "hulkenberg",
+        "audi"
+      ],
+      "LAW": [
+        "lawson",
+        "rb"
+      ],
+      "OCO": [
+        "ocon",
+        "haas"
+      ],
+      "LIN": [
+        "arvid_lindblad",
+        "rb"
+      ],
+      "COL": [
+        "colapinto",
+        "alpine"
+      ],
+      "HAM": [
+        "hamilton",
+        "ferrari"
+      ],
+      "SAI": [
+        "sainz",
+        "williams"
+      ],
+      "RUS": [
+        "russell",
+        "mercedes"
+      ],
+      "BOT": [
+        "bottas",
+        "cadillac"
+      ],
+      "PIA": [
+        "piastri",
+        "mclaren"
+      ],
+      "BEA": [
+        "bearman",
+        "haas"
+      ]
+    },
+    "practice": {
+      "NOR": [
+        90.208,
+        93.681
+      ],
+      "VER": [
+        89.607,
+        93.596
+      ],
+      "BOR": [
+        91.111,
+        92.868
+      ],
+      "HAD": [
+        90.873,
+        94.395
+      ],
+      "GAS": [
+        90.587,
+        92.357
+      ],
+      "PER": [
+        92.047,
+        96.842
+      ],
+      "ANT": [
+        90.079,
+        92.981
+      ],
+      "ALO": [
+        92.593,
+        93.887
+      ],
+      "LEC": [
+        89.31,
+        92.891
+      ],
+      "STR": [
+        92.959,
+        93.62
+      ],
+      "ALB": [
+        91.024,
+        94.719
+      ],
+      "HUL": [
+        91.595,
+        94.361
+      ],
+      "LAW": [
+        91.648,
+        95.547
+      ],
+      "OCO": [
+        91.635,
+        94.286
+      ],
+      "LIN": [
+        92.862,
+        95.73
+      ],
+      "COL": [
+        91.015,
+        94.179
+      ],
+      "HAM": [
+        89.777,
+        93.236
+      ],
+      "SAI": [
+        90.93,
+        93.692
+      ],
+      "RUS": [
+        90.1,
+        92.978
+      ],
+      "BOT": [
+        92.762,
+        97.296
+      ],
+      "PIA": [
+        60.351,
+        60.351
+      ],
+      "BEA": [
+        91.091,
+        94.595
+      ]
+    },
+    "practice_end": "2026-05-01T17:30:00+00:00",
+    "sprint": [
+      "NOR",
+      "PIA",
+      "LEC",
+      "RUS",
+      "VER",
+      "ANT",
+      "HAM",
+      "GAS",
+      "HAD",
+      "COL",
+      "OCO",
+      "BEA",
+      "SAI",
+      "LAW",
+      "ALO",
+      "PER",
+      "STR",
+      "ALB",
+      "BOT",
+      "HUL",
+      "LIN",
+      "BOR"
+    ],
+    "sprint_end": "2026-05-02T17:00:00+00:00",
+    "quali_start": "2026-05-02T20:00:00+00:00",
+    "quali_end": "2026-05-02T21:00:00+00:00",
+    "qualifying": [
+      "ANT",
+      "VER",
+      "LEC",
+      "NOR",
+      "RUS",
+      "HAM",
+      "PIA",
+      "COL",
+      "GAS",
+      "HUL",
+      "LAW",
+      "BEA",
+      "SAI",
+      "OCO",
+      "ALB",
+      "LIN",
+      "ALO",
+      "STR",
+      "BOT",
+      "PER",
+      "BOR",
+      "HAD"
+    ],
+    "grid": [
+      "ANT",
+      "VER",
+      "LEC",
+      "NOR",
+      "RUS",
+      "HAM",
+      "PIA",
+      "COL",
+      "GAS",
+      "HUL",
+      "LAW",
+      "BEA",
+      "SAI",
+      "OCO",
+      "ALB",
+      "LIN",
+      "ALO",
+      "STR",
+      "BOT",
+      "PER",
+      "BOR"
+    ],
+    "published": "2026-05-03T16:00:00+00:00",
+    "url": "https://www.fia.com/system/files/decision-document/2026_miami_grand_prix_-_final_starting_grid.pdf",
+    "sessions": [
+      11270,
+      11275,
+      11276
+    ],
+    "updates": [
+      {
+        "issued": "2026-05-03T15:52:00+00:00",
+        "title": "Doc 78 - Parts and Parameters been replaced and or changed during Race Parc Ferm\u00e9",
+        "url": "https://www.fia.com/system/files/decision-document/2026_miami_grand_prix_-_parts_and_parameters_been_replaced_and_or_changed_during_race_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-05-03T14:43:00+00:00",
+        "title": "Doc 75 - Infringement - Car 6 - PU Elements changed under Parc Ferme",
+        "url": "https://www.fia.com/system/files/decision-document/2026_miami_grand_prix_-_infringement_-_car_6_-_pu_elements_changed_under_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-05-03T13:53:00+00:00",
+        "title": "Doc 74 - Parc Ferm\u00e9 Issues",
+        "url": "https://www.fia.com/system/files/decision-document/2026_miami_grand_prix_-_parc_ferme_issues.pdf"
+      },
+      {
+        "issued": "2026-05-03T11:47:00+00:00",
+        "title": "Doc 72 - Final Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_miami_grand_prix_-_final_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-05-02T23:05:00+00:00",
+        "title": "Doc 63 - New PU Elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_miami_grand_prix_-_new_pu_elements_for_this_competition_1.pdf"
+      },
+      {
+        "issued": "2026-05-02T22:26:00+00:00",
+        "title": "Doc 62 - New PU Elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_miami_grand_prix_-_new_pu_elements_for_this_competition_0.pdf"
+      },
+      {
+        "issued": "2026-05-02T21:20:00+00:00",
+        "title": "Doc 58 - Provisional Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_miami_grand_prix_-_provisional_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-05-02T14:55:00+00:00",
+        "title": "Doc 41 - Parts and parameters been replaced and or changed during Parc Ferm\u00e9",
+        "url": "https://www.fia.com/system/files/decision-document/2026_miami_grand_prix_-_parts_and_parameters_been_replaced_and_or_changed_during_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-05-02T14:54:00+00:00",
+        "title": "Doc 40 - Infringement - Car 41 - Parc Ferme",
+        "url": "https://www.fia.com/system/files/decision-document/2026_miami_grand_prix_-_infringement_-_car_41_-_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-05-02T14:20:00+00:00",
+        "title": "Doc 39 - Curfew and Parc Ferm\u00e9 Issues",
+        "url": "https://www.fia.com/system/files/decision-document/2026_miami_grand_prix_-_curfew_and_parc_ferme_issues.pdf"
+      },
+      {
+        "issued": "2026-05-02T00:45:00+00:00",
+        "title": "Doc 34 - Final Sprint Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_miami_grand_prix_-_final_sprint_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-05-01T21:33:00+00:00",
+        "title": "Doc 23 - Provisional Sprint Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_miami_grand_prix_-_provisional_sprint_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-05-01T17:03:00+00:00",
+        "title": "Doc 14 - New PU Elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_miami_grand_prix_-_new_pu_elements_for_this_competition.pdf"
+      },
+      {
+        "issued": "2026-05-01T13:48:00+00:00",
+        "title": "Doc 9 - PU elements used per driver up to now",
+        "url": "https://www.fia.com/system/files/decision-document/2026_miami_grand_prix_-_pu_elements_used_per_driver_up_to_now.pdf"
+      },
+      {
+        "issued": "2026-05-01T13:36:00+00:00",
+        "title": "Doc 8 - Car Presentation Submissions",
+        "url": "https://www.fia.com/system/files/decision-document/2026_miami_grand_prix_-_car_presentation_submissions.pdf"
+      },
+      {
+        "issued": "2026-04-30T22:32:00+00:00",
+        "title": "Doc 7 - Power Unit Information",
+        "url": "https://www.fia.com/system/files/decision-document/2026_miami_grand_prix_-_power_unit_information.pdf"
+      }
+    ]
+  },
+  {
+    "day": "2026-05-24",
+    "venue": "Montr\u00e9al",
+    "start": "2026-05-24T20:00:00+00:00",
+    "seats": {
+      "NOR": [
+        "norris",
+        "mclaren"
+      ],
+      "VER": [
+        "max_verstappen",
+        "red_bull"
+      ],
+      "BOR": [
+        "bortoleto",
+        "audi"
+      ],
+      "HAD": [
+        "hadjar",
+        "red_bull"
+      ],
+      "GAS": [
+        "gasly",
+        "alpine"
+      ],
+      "PER": [
+        "perez",
+        "cadillac"
+      ],
+      "ANT": [
+        "antonelli",
+        "mercedes"
+      ],
+      "ALO": [
+        "alonso",
+        "aston_martin"
+      ],
+      "LEC": [
+        "leclerc",
+        "ferrari"
+      ],
+      "STR": [
+        "stroll",
+        "aston_martin"
+      ],
+      "ALB": [
+        "albon",
+        "williams"
+      ],
+      "HUL": [
+        "hulkenberg",
+        "audi"
+      ],
+      "LAW": [
+        "lawson",
+        "rb"
+      ],
+      "OCO": [
+        "ocon",
+        "haas"
+      ],
+      "LIN": [
+        "arvid_lindblad",
+        "rb"
+      ],
+      "COL": [
+        "colapinto",
+        "alpine"
+      ],
+      "HAM": [
+        "hamilton",
+        "ferrari"
+      ],
+      "SAI": [
+        "sainz",
+        "williams"
+      ],
+      "RUS": [
+        "russell",
+        "mercedes"
+      ],
+      "BOT": [
+        "bottas",
+        "cadillac"
+      ],
+      "PIA": [
+        "piastri",
+        "mclaren"
+      ],
+      "BEA": [
+        "bearman",
+        "haas"
+      ]
+    },
+    "practice": {
+      "NOR": [
+        74.799,
+        75.541
+      ],
+      "VER": [
+        74.366,
+        76.635
+      ],
+      "BOR": [
+        76.214,
+        77.276
+      ],
+      "HAD": [
+        76.253,
+        77.043
+      ],
+      "GAS": [
+        76.809,
+        77.857
+      ],
+      "PER": [
+        77.926,
+        78.462
+      ],
+      "ANT": [
+        73.402,
+        75.77
+      ],
+      "ALO": [
+        75.863,
+        77.307
+      ],
+      "LEC": [
+        74.355,
+        75.952
+      ],
+      "STR": [
+        76.978,
+        77.992
+      ],
+      "ALB": [
+        76.642,
+        77.584
+      ],
+      "HUL": [
+        75.698,
+        76.626
+      ],
+      "LAW": [
+        77.431,
+        78.32
+      ],
+      "OCO": [
+        76.497,
+        78.048
+      ],
+      "LIN": [
+        75.452,
+        76.867
+      ],
+      "HAM": [
+        74.176,
+        76.075
+      ],
+      "SAI": [
+        76.66,
+        77.438
+      ],
+      "RUS": [
+        73.544,
+        75.729
+      ],
+      "BOT": [
+        77.868,
+        78.369
+      ],
+      "PIA": [
+        74.963,
+        76.335
+      ],
+      "BEA": [
+        77.77,
+        78.66
+      ]
+    },
+    "practice_end": "2026-05-22T17:30:00+00:00",
+    "sprint": [
+      "RUS",
+      "NOR",
+      "ANT",
+      "PIA",
+      "LEC",
+      "HAM",
+      "VER",
+      "LIN",
+      "COL",
+      "SAI",
+      "LAW",
+      "BOR",
+      "OCO",
+      "PER",
+      "HUL",
+      "STR",
+      "BOT",
+      "BEA",
+      "ALB",
+      "GAS",
+      "HAD",
+      "ALO"
+    ],
+    "sprint_end": "2026-05-23T17:00:00+00:00",
+    "quali_start": "2026-05-23T20:00:00+00:00",
+    "quali_end": "2026-05-23T21:00:00+00:00",
+    "qualifying": [
+      "RUS",
+      "ANT",
+      "NOR",
+      "PIA",
+      "HAM",
+      "VER",
+      "HAD",
+      "LEC",
+      "LIN",
+      "COL",
+      "HUL",
+      "LAW",
+      "BOR",
+      "GAS",
+      "SAI",
+      "BEA",
+      "OCO",
+      "ALB",
+      "ALO",
+      "PER",
+      "STR",
+      "BOT"
+    ],
+    "grid": [
+      "RUS",
+      "ANT",
+      "NOR",
+      "PIA",
+      "HAM",
+      "VER",
+      "HAD",
+      "LEC",
+      "LIN",
+      "COL",
+      "HUL",
+      "LAW",
+      "BOR",
+      "GAS",
+      "SAI",
+      "BEA",
+      "OCO",
+      "ALB",
+      "ALO",
+      "PER",
+      "BOT"
+    ],
+    "published": "2026-05-24T19:00:00+00:00",
+    "url": "https://www.fia.com/system/files/decision-document/2026_canadian_grand_prix_-_final_starting_grid.pdf",
+    "sessions": [
+      11281,
+      11286,
+      11287
+    ],
+    "updates": [
+      {
+        "issued": "2026-05-24T18:52:00+00:00",
+        "title": "Doc 90 - Parts and Parameters been replaced and or changed during Race Parc Ferm\u00e9",
+        "url": "https://www.fia.com/system/files/decision-document/2026_canadian_grand_prix_-_parts_and_parameters_been_replaced_and_or_changed_during_race_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-05-24T17:08:00+00:00",
+        "title": "Doc 89 - Infringement - Car 18 - PU Elements changed under Parc Ferme",
+        "url": "https://www.fia.com/system/files/decision-document/2026_canadian_grand_prix_-_infringement_-_car_18_-_pu_elements_changed_under_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-05-24T15:46:00+00:00",
+        "title": "Doc 88 - Parc Ferm\u00e9 Issues",
+        "url": "https://www.fia.com/system/files/decision-document/2026_canadian_grand_prix_-_parc_ferme_issues_0.pdf"
+      },
+      {
+        "issued": "2026-05-23T23:38:00+00:00",
+        "title": "Doc 83 - Final Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_canadian_grand_prix_-_final_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-05-23T21:17:00+00:00",
+        "title": "Doc 74 - Provisional Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_canadian_grand_prix_-_provisional_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-05-23T20:33:00+00:00",
+        "title": "Doc 65 - New PU Elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_canadian_grand_prix_-_new_pu_elements_for_this_competition_1.pdf"
+      },
+      {
+        "issued": "2026-05-23T15:18:00+00:00",
+        "title": "Doc 49 - Infringement - Car 23 - Parc Ferme",
+        "url": "https://www.fia.com/system/files/decision-document/2026_canadian_grand_prix_-_infringement_-_car_23_-_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-05-23T15:17:00+00:00",
+        "title": "Doc 48 - Infringement - Car 10 - Parc Ferme",
+        "url": "https://www.fia.com/system/files/decision-document/2026_canadian_grand_prix_-_infringement_-_car_10_-_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-05-23T15:14:00+00:00",
+        "title": "Doc 47 - Infringement - Car 87 - Parc Ferme",
+        "url": "https://www.fia.com/system/files/decision-document/2026_canadian_grand_prix_-_infringement_-_car_87_-_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-05-23T15:14:00+00:00",
+        "title": "Doc 46 - Infringement - Car 77 - Parc Ferme",
+        "url": "https://www.fia.com/system/files/decision-document/2026_canadian_grand_prix_-_infringement_-_car_77_-_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-05-23T15:07:00+00:00",
+        "title": "Doc 45 - Parts and parameters been replaced and or changed during Parc Ferm\u00e9",
+        "url": "https://www.fia.com/system/files/decision-document/2026_canadian_grand_prix_-_parts_and_parameters_been_replaced_and_or_changed_during_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-05-23T14:46:00+00:00",
+        "title": "Doc 44 - Parc Ferm\u00e9 Issues",
+        "url": "https://www.fia.com/system/files/decision-document/2026_canadian_grand_prix_-_parc_ferme_issues.pdf"
+      },
+      {
+        "issued": "2026-05-23T00:01:00+00:00",
+        "title": "Doc 35 - Final Sprint Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_canadian_grand_prix_-_final_sprint_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-05-22T22:37:00+00:00",
+        "title": "Doc 29 - New PU Elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_canadian_grand_prix_-_new_pu_elements_for_this_competition_0.pdf"
+      },
+      {
+        "issued": "2026-05-22T21:51:00+00:00",
+        "title": "Doc 28 - Provisional Sprint Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_canadian_grand_prix_-_provisional_sprint_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-05-22T16:52:00+00:00",
+        "title": "Doc 16 - New PU Elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_canadian_grand_prix_-_new_pu_elements_for_this_competition.pdf"
+      },
+      {
+        "issued": "2026-05-22T14:18:00+00:00",
+        "title": "Doc 12 - PU elements used per driver up to now",
+        "url": "https://www.fia.com/system/files/decision-document/2026_canadian_grand_prix_-_pu_elements_used_per_driver_up_to_now.pdf"
+      },
+      {
+        "issued": "2026-05-22T14:00:00+00:00",
+        "title": "Doc 11 - Car Presentation Submissions",
+        "url": "https://www.fia.com/system/files/decision-document/2026_canadian_grand_prix_-_car_presentation_submissions.pdf"
+      },
+      {
+        "issued": "2026-05-21T14:10:00+00:00",
+        "title": "Doc 5 - Power Unit Information",
+        "url": "https://www.fia.com/system/files/decision-document/2026_canadian_grand_prix_-_power_unit_information.pdf"
+      }
+    ]
+  },
+  {
+    "day": "2026-06-07",
+    "venue": "Monte Carlo",
+    "start": "2026-06-07T13:00:00+00:00",
+    "seats": {
+      "NOR": [
+        "norris",
+        "mclaren"
+      ],
+      "VER": [
+        "max_verstappen",
+        "red_bull"
+      ],
+      "BOR": [
+        "bortoleto",
+        "audi"
+      ],
+      "HAD": [
+        "hadjar",
+        "red_bull"
+      ],
+      "GAS": [
+        "gasly",
+        "alpine"
+      ],
+      "PER": [
+        "perez",
+        "cadillac"
+      ],
+      "ANT": [
+        "antonelli",
+        "mercedes"
+      ],
+      "ALO": [
+        "alonso",
+        "aston_martin"
+      ],
+      "LEC": [
+        "leclerc",
+        "ferrari"
+      ],
+      "STR": [
+        "stroll",
+        "aston_martin"
+      ],
+      "ALB": [
+        "albon",
+        "williams"
+      ],
+      "HUL": [
+        "hulkenberg",
+        "audi"
+      ],
+      "LAW": [
+        "lawson",
+        "rb"
+      ],
+      "OCO": [
+        "ocon",
+        "haas"
+      ],
+      "LIN": [
+        "arvid_lindblad",
+        "rb"
+      ],
+      "COL": [
+        "colapinto",
+        "alpine"
+      ],
+      "HAM": [
+        "hamilton",
+        "ferrari"
+      ],
+      "SAI": [
+        "sainz",
+        "williams"
+      ],
+      "RUS": [
+        "russell",
+        "mercedes"
+      ],
+      "BOT": [
+        "bottas",
+        "cadillac"
+      ],
+      "PIA": [
+        "piastri",
+        "mclaren"
+      ],
+      "BEA": [
+        "bearman",
+        "haas"
+      ]
+    },
+    "practice": {
+      "NOR": [
+        74.006,
+        74.415
+      ],
+      "VER": [
+        73.662,
+        73.975
+      ],
+      "BOR": [
+        73.82,
+        74.781
+      ],
+      "HAD": [
+        73.877,
+        74.703
+      ],
+      "GAS": [
+        74.48,
+        75.093
+      ],
+      "PER": [
+        74.945,
+        75.755
+      ],
+      "ANT": [
+        72.72,
+        73.374
+      ],
+      "ALO": [
+        75.567,
+        76.471
+      ],
+      "LEC": [
+        73.047,
+        75.184
+      ],
+      "STR": [
+        75.921,
+        77.334
+      ],
+      "ALB": [
+        74.801,
+        75.245
+      ],
+      "HUL": [
+        74.05,
+        74.459
+      ],
+      "LAW": [
+        74.587,
+        75.594
+      ],
+      "OCO": [
+        74.278,
+        75.097
+      ],
+      "LIN": [
+        74.918,
+        75.44
+      ],
+      "COL": [
+        75.179,
+        75.772
+      ],
+      "HAM": [
+        73.051,
+        75.358
+      ],
+      "SAI": [
+        74.336,
+        75.123
+      ],
+      "RUS": [
+        73.483,
+        74.814
+      ],
+      "BOT": [
+        75.451,
+        76.434
+      ],
+      "PIA": [
+        73.698,
+        74.072
+      ],
+      "BEA": [
+        74.487,
+        75.085
+      ]
+    },
+    "practice_end": "2026-06-06T11:30:00+00:00",
+    "sprint": [],
+    "sprint_end": null,
+    "quali_start": "2026-06-06T14:00:00+00:00",
+    "quali_end": "2026-06-06T15:00:00+00:00",
+    "qualifying": [
+      "ANT",
+      "VER",
+      "HAM",
+      "LEC",
+      "HAD",
+      "RUS",
+      "PIA",
+      "NOR",
+      "GAS",
+      "LAW",
+      "ALB",
+      "SAI",
+      "HUL",
+      "COL",
+      "LIN",
+      "BOR",
+      "OCO",
+      "PER",
+      "BEA",
+      "BOT",
+      "ALO",
+      "STR"
+    ],
+    "grid": [
+      "ANT",
+      "VER",
+      "HAM",
+      "LEC",
+      "HAD",
+      "RUS",
+      "PIA",
+      "NOR",
+      "GAS",
+      "LAW",
+      "ALB",
+      "SAI",
+      "HUL",
+      "COL",
+      "LIN",
+      "BOR",
+      "OCO",
+      "PER",
+      "BEA",
+      "BOT",
+      "ALO",
+      "STR"
+    ],
+    "published": "2026-06-07T12:00:00+00:00",
+    "url": "https://www.fia.com/system/files/decision-document/2026_monaco_grand_prix_-_final_starting_grid.pdf",
+    "sessions": [
+      11294,
+      11295
+    ],
+    "updates": [
+      {
+        "issued": "2026-06-07T11:51:00+00:00",
+        "title": "Doc 67 - Parts and parameters replaced and or changed during Parc Ferm\u00e9",
+        "url": "https://www.fia.com/system/files/decision-document/2026_monaco_grand_prix_-_parts_and_parameters_replaced_and_or_changed_during_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-06-06T17:35:00+00:00",
+        "title": "Doc 63 - Final Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_monaco_grand_prix_-_final_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-06-06T15:21:00+00:00",
+        "title": "Doc 55 - Provisional Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_monaco_grand_prix_-_provisional_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-06-06T10:52:00+00:00",
+        "title": "Doc 46 - New PU elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_monaco_grand_prix_-_new_pu_elements_for_this_competition_1.pdf"
+      },
+      {
+        "issued": "2026-06-05T15:07:00+00:00",
+        "title": "Doc 33 - New PU elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_monaco_grand_prix_-_new_pu_elements_for_this_competition_0.pdf"
+      },
+      {
+        "issued": "2026-06-05T11:48:00+00:00",
+        "title": "Doc 19 - New PU elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_monaco_grand_prix_-_new_pu_elements_for_this_competition.pdf"
+      },
+      {
+        "issued": "2026-06-05T09:00:00+00:00",
+        "title": "Doc 15 - Car Presentation Submissions",
+        "url": "https://www.fia.com/system/files/decision-document/2026_monaco_grand_prix_-_car_presentation_submissions.pdf"
+      },
+      {
+        "issued": "2026-06-05T08:32:00+00:00",
+        "title": "Doc 14 - PU elements used per driver up to now",
+        "url": "https://www.fia.com/system/files/decision-document/2026_monaco_grand_prix_-_pu_elements_used_per_driver_up_to_now.pdf"
+      },
+      {
+        "issued": "2026-06-03T13:04:00+00:00",
+        "title": "Doc 4 - Power Unit Information",
+        "url": "https://www.fia.com/system/files/decision-document/2026_monaco_grand_prix_-_power_unit_information.pdf"
+      }
+    ]
+  },
+  {
+    "day": "2026-06-14",
+    "venue": "Barcelona",
+    "start": "2026-06-14T13:00:00+00:00",
+    "seats": {
+      "NOR": [
+        "norris",
+        "mclaren"
+      ],
+      "VER": [
+        "max_verstappen",
+        "red_bull"
+      ],
+      "BOR": [
+        "bortoleto",
+        "audi"
+      ],
+      "HAD": [
+        "hadjar",
+        "red_bull"
+      ],
+      "GAS": [
+        "gasly",
+        "alpine"
+      ],
+      "PER": [
+        "perez",
+        "cadillac"
+      ],
+      "ANT": [
+        "antonelli",
+        "mercedes"
+      ],
+      "ALO": [
+        "alonso",
+        "aston_martin"
+      ],
+      "LEC": [
+        "leclerc",
+        "ferrari"
+      ],
+      "STR": [
+        "stroll",
+        "aston_martin"
+      ],
+      "ALB": [
+        "albon",
+        "williams"
+      ],
+      "HUL": [
+        "hulkenberg",
+        "audi"
+      ],
+      "LAW": [
+        "lawson",
+        "rb"
+      ],
+      "OCO": [
+        "ocon",
+        "haas"
+      ],
+      "LIN": [
+        "arvid_lindblad",
+        "rb"
+      ],
+      "COL": [
+        "colapinto",
+        "alpine"
+      ],
+      "HAM": [
+        "hamilton",
+        "ferrari"
+      ],
+      "SAI": [
+        "sainz",
+        "williams"
+      ],
+      "RUS": [
+        "russell",
+        "mercedes"
+      ],
+      "BOT": [
+        "bottas",
+        "cadillac"
+      ],
+      "PIA": [
+        "piastri",
+        "mclaren"
+      ],
+      "BEA": [
+        "bearman",
+        "haas"
+      ]
+    },
+    "practice": {
+      "NOR": [
+        75.925,
+        76.759
+      ],
+      "VER": [
+        76.434,
+        76.855
+      ],
+      "BOR": [
+        77.027,
+        77.581
+      ],
+      "HAD": [
+        76.684,
+        77.482
+      ],
+      "GAS": [
+        77.583,
+        77.998
+      ],
+      "PER": [
+        78.691,
+        82.383
+      ],
+      "ANT": [
+        76.5,
+        76.512
+      ],
+      "ALO": [
+        79.496,
+        79.999
+      ],
+      "LEC": [
+        75.922,
+        76.76
+      ],
+      "STR": [
+        80.103,
+        80.375
+      ],
+      "ALB": [
+        78.412,
+        79.147
+      ],
+      "HUL": [
+        76.961,
+        78.509
+      ],
+      "LAW": [
+        77.324,
+        77.598
+      ],
+      "OCO": [
+        78.04,
+        78.645
+      ],
+      "LIN": [
+        77.02,
+        77.493
+      ],
+      "COL": [
+        77.625,
+        78.792
+      ],
+      "HAM": [
+        76.381,
+        77.131
+      ],
+      "SAI": [
+        77.73,
+        82.204
+      ],
+      "RUS": [
+        75.679,
+        75.969
+      ],
+      "BOT": [
+        79.962,
+        82.472
+      ],
+      "PIA": [
+        75.893,
+        76.958
+      ],
+      "BEA": [
+        78.391,
+        78.397
+      ]
+    },
+    "practice_end": "2026-06-13T11:30:00+00:00",
+    "sprint": [],
+    "sprint_end": null,
+    "quali_start": "2026-06-13T14:00:00+00:00",
+    "quali_end": "2026-06-13T15:00:00+00:00",
+    "qualifying": [
+      "RUS",
+      "HAM",
+      "ANT",
+      "NOR",
+      "VER",
+      "HAD",
+      "PIA",
+      "LAW",
+      "HUL",
+      "LEC",
+      "LIN",
+      "BOR",
+      "COL",
+      "GAS",
+      "BEA",
+      "SAI",
+      "OCO",
+      "ALB",
+      "PER",
+      "BOT",
+      "STR",
+      "ALO"
+    ],
+    "grid": [
+      "RUS",
+      "HAM",
+      "ANT",
+      "NOR",
+      "VER",
+      "HAD",
+      "PIA",
+      "LAW",
+      "HUL",
+      "LEC",
+      "LIN",
+      "BOR",
+      "COL",
+      "GAS",
+      "BEA",
+      "SAI",
+      "OCO",
+      "ALB",
+      "PER",
+      "BOT",
+      "STR"
+    ],
+    "published": "2026-06-14T12:00:00+00:00",
+    "url": "https://www.fia.com/system/files/decision-document/2026_barcelona-catalunya_grand_prix_-_final_starting_grid.pdf",
+    "sessions": [
+      11302,
+      11303
+    ],
+    "updates": [
+      {
+        "issued": "2026-06-14T11:52:00+00:00",
+        "title": "Doc 53 - Parts and Parameters been replaced and or changed during Parc Ferm\u00e9",
+        "url": "https://www.fia.com/system/files/decision-document/2026_barcelona-catalunya_grand_prix_-_parts_and_parameters_been_replaced_and_or_changed_during_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-06-14T10:56:00+00:00",
+        "title": "Doc 52 - Infringement - Car 14 - PU elements and changes used during Parc Ferme",
+        "url": "https://www.fia.com/system/files/decision-document/2026_barcelona-catalunya_grand_prix_-_infringement_-_car_14_-_pu_elements_and_changes_used_during_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-06-14T09:17:00+00:00",
+        "title": "Doc 50 - Parc Ferm\u00e9 Issues",
+        "url": "https://www.fia.com/system/files/decision-document/2026_barcelona-catalunya_grand_prix_-_parc_ferme_issues.pdf"
+      },
+      {
+        "issued": "2026-06-13T17:22:00+00:00",
+        "title": "Doc 45 - Final Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_barcelona-catalunya_grand_prix_-_final_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-06-13T15:25:00+00:00",
+        "title": "Doc 41 - Provisional Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_barcelona-catalunya_grand_prix_-_provisional_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-06-13T10:50:00+00:00",
+        "title": "Doc 32 - New PU Elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_barcelona-catalunya_grand_prix_-_new_pu_elements_for_this_competition_1.pdf"
+      },
+      {
+        "issued": "2026-06-13T09:12:00+00:00",
+        "title": "Doc 31 - Power Unit Information V2",
+        "url": "https://www.fia.com/system/files/decision-document/2026_barcelona-catalunya_grand_prix_-_power_unit_information_v2.pdf"
+      },
+      {
+        "issued": "2026-06-12T15:02:00+00:00",
+        "title": "Doc 18 - New PU Elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_barcelona-catalunya_grand_prix_-_new_pu_elements_for_this_competition_0.pdf"
+      },
+      {
+        "issued": "2026-06-12T12:21:00+00:00",
+        "title": "Doc 15 - New PU Elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_barcelona-catalunya_grand_prix_-_new_pu_elements_for_this_competition.pdf"
+      },
+      {
+        "issued": "2026-06-12T09:00:00+00:00",
+        "title": "Doc 14 - Car Presentation Submissions",
+        "url": "https://www.fia.com/system/files/decision-document/2026_barcelona-catalunya_grand_prix_-_car_presentation_submissions.pdf"
+      },
+      {
+        "issued": "2026-06-12T09:47:00+00:00",
+        "title": "Doc 11 - PU elements used per driver up to now",
+        "url": "https://www.fia.com/system/files/decision-document/2026_barcelona-catalunya_grand_prix_-_pu_elements_used_per_driver_up_to_now.pdf"
+      },
+      {
+        "issued": "2026-06-11T14:32:00+00:00",
+        "title": "Doc 5 - Power Unit Information",
+        "url": "https://www.fia.com/system/files/decision-document/2026_barcelona-catalunya_grand_prix_-_power_unit_information.pdf"
+      }
+    ]
+  },
+  {
+    "day": "2026-06-28",
+    "venue": "Spielberg",
+    "start": "2026-06-28T13:00:00+00:00",
+    "seats": {
+      "NOR": [
+        "norris",
+        "mclaren"
+      ],
+      "VER": [
+        "max_verstappen",
+        "red_bull"
+      ],
+      "BOR": [
+        "bortoleto",
+        "audi"
+      ],
+      "HAD": [
+        "hadjar",
+        "red_bull"
+      ],
+      "GAS": [
+        "gasly",
+        "alpine"
+      ],
+      "PER": [
+        "perez",
+        "cadillac"
+      ],
+      "ANT": [
+        "antonelli",
+        "mercedes"
+      ],
+      "ALO": [
+        "alonso",
+        "aston_martin"
+      ],
+      "LEC": [
+        "leclerc",
+        "ferrari"
+      ],
+      "STR": [
+        "stroll",
+        "aston_martin"
+      ],
+      "ALB": [
+        "albon",
+        "williams"
+      ],
+      "HUL": [
+        "hulkenberg",
+        "audi"
+      ],
+      "LAW": [
+        "lawson",
+        "rb"
+      ],
+      "OCO": [
+        "ocon",
+        "haas"
+      ],
+      "LIN": [
+        "arvid_lindblad",
+        "rb"
+      ],
+      "COL": [
+        "colapinto",
+        "alpine"
+      ],
+      "HAM": [
+        "hamilton",
+        "ferrari"
+      ],
+      "SAI": [
+        "sainz",
+        "williams"
+      ],
+      "RUS": [
+        "russell",
+        "mercedes"
+      ],
+      "BOT": [
+        "bottas",
+        "cadillac"
+      ],
+      "PIA": [
+        "piastri",
+        "mclaren"
+      ],
+      "BEA": [
+        "bearman",
+        "haas"
+      ]
+    },
+    "practice": {
+      "NOR": [
+        67.36,
+        67.676
+      ],
+      "VER": [
+        67.369,
+        67.677
+      ],
+      "BOR": [
+        68.311,
+        69.571
+      ],
+      "HAD": [
+        67.912,
+        69.396
+      ],
+      "GAS": [
+        68.193,
+        68.304
+      ],
+      "PER": [
+        69.532,
+        73.591
+      ],
+      "ANT": [
+        67.134,
+        67.363
+      ],
+      "ALO": [
+        70.421,
+        71.6
+      ],
+      "LEC": [
+        67.452,
+        67.623
+      ],
+      "STR": [
+        70.567,
+        71.44
+      ],
+      "ALB": [
+        68.992,
+        71.21
+      ],
+      "HUL": [
+        68.303,
+        69.201
+      ],
+      "LAW": [
+        68.031,
+        69.47
+      ],
+      "OCO": [
+        68.707,
+        69.304
+      ],
+      "LIN": [
+        68.109,
+        69.073
+      ],
+      "COL": [
+        68.394,
+        69.156
+      ],
+      "HAM": [
+        67.211,
+        67.865
+      ],
+      "SAI": [
+        68.843,
+        71.662
+      ],
+      "RUS": [
+        67.096,
+        67.55
+      ],
+      "BOT": [
+        69.74,
+        72.767
+      ],
+      "PIA": [
+        67.344,
+        67.612
+      ],
+      "BEA": [
+        68.529,
+        68.969
+      ]
+    },
+    "practice_end": "2026-06-27T11:30:00+00:00",
+    "sprint": [],
+    "sprint_end": null,
+    "quali_start": "2026-06-27T14:00:00+00:00",
+    "quali_end": "2026-06-27T15:00:00+00:00",
+    "qualifying": [
+      "RUS",
+      "LEC",
+      "HAM",
+      "ANT",
+      "VER",
+      "NOR",
+      "PIA",
+      "HAD",
+      "LAW",
+      "LIN",
+      "GAS",
+      "BOR",
+      "BEA",
+      "HUL",
+      "OCO",
+      "COL",
+      "SAI",
+      "ALB",
+      "PER",
+      "BOT",
+      "ALO",
+      "STR"
+    ],
+    "grid": [
+      "RUS",
+      "LEC",
+      "HAM",
+      "ANT",
+      "VER",
+      "NOR",
+      "PIA",
+      "HAD",
+      "LAW",
+      "LIN",
+      "GAS",
+      "BOR",
+      "BEA",
+      "HUL",
+      "OCO",
+      "COL",
+      "SAI",
+      "ALB",
+      "PER",
+      "BOT",
+      "ALO",
+      "STR"
+    ],
+    "published": "2026-06-28T12:00:00+00:00",
+    "url": "https://www.fia.com/system/files/decision-document/2026_austrian_grand_prix_-_final_starting_grid.pdf",
+    "sessions": [
+      11310,
+      11311
+    ],
+    "updates": [
+      {
+        "issued": "2026-06-28T11:51:00+00:00",
+        "title": "Doc 40 - Parts and Parameters been replaced and or changed during Parc Ferm\u00e9",
+        "url": "https://www.fia.com/system/files/decision-document/2026_austrian_grand_prix_-_parts_and_parameters_been_replaced_and_or_changed_during_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-06-27T17:56:00+00:00",
+        "title": "Doc 36 - Final Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_austrian_grand_prix_-_final_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-06-27T15:21:00+00:00",
+        "title": "Doc 30 - Provisional Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_austrian_grand_prix_-_provisional_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-06-26T12:25:00+00:00",
+        "title": "Doc 15 - New PU Elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_austrian_grand_prix_-_new_pu_elements_for_this_competition.pdf"
+      },
+      {
+        "issued": "2026-06-26T09:00:00+00:00",
+        "title": "Doc 14 - Car Presentation Submissions",
+        "url": "https://www.fia.com/system/files/decision-document/2026_austrian_grand_prix_-_car_presentation_submissions.pdf"
+      },
+      {
+        "issued": "2026-06-26T07:39:00+00:00",
+        "title": "Doc 9 - PU elements used per driver up to now",
+        "url": "https://www.fia.com/system/files/decision-document/2026_austrian_grand_prix_-_pu_elements_used_per_driver_up_to_now.pdf"
+      },
+      {
+        "issued": "2026-06-25T09:56:00+00:00",
+        "title": "Doc 5 - Power Unit Information",
+        "url": "https://www.fia.com/system/files/decision-document/2026_austrian_grand_prix_-_power_unit_information.pdf"
+      }
+    ]
+  },
+  {
+    "day": "2026-07-05",
+    "venue": "Silverstone",
+    "start": "2026-07-05T14:00:00+00:00",
+    "seats": {
+      "NOR": [
+        "norris",
+        "mclaren"
+      ],
+      "VER": [
+        "max_verstappen",
+        "red_bull"
+      ],
+      "BOR": [
+        "bortoleto",
+        "audi"
+      ],
+      "HAD": [
+        "hadjar",
+        "red_bull"
+      ],
+      "GAS": [
+        "gasly",
+        "alpine"
+      ],
+      "PER": [
+        "perez",
+        "cadillac"
+      ],
+      "ANT": [
+        "antonelli",
+        "mercedes"
+      ],
+      "ALO": [
+        "alonso",
+        "aston_martin"
+      ],
+      "LEC": [
+        "leclerc",
+        "ferrari"
+      ],
+      "STR": [
+        "stroll",
+        "aston_martin"
+      ],
+      "ALB": [
+        "albon",
+        "williams"
+      ],
+      "HUL": [
+        "hulkenberg",
+        "audi"
+      ],
+      "LAW": [
+        "lawson",
+        "rb"
+      ],
+      "OCO": [
+        "ocon",
+        "haas"
+      ],
+      "LIN": [
+        "arvid_lindblad",
+        "rb"
+      ],
+      "COL": [
+        "colapinto",
+        "alpine"
+      ],
+      "HAM": [
+        "hamilton",
+        "ferrari"
+      ],
+      "SAI": [
+        "sainz",
+        "williams"
+      ],
+      "RUS": [
+        "russell",
+        "mercedes"
+      ],
+      "BOT": [
+        "bottas",
+        "cadillac"
+      ],
+      "PIA": [
+        "piastri",
+        "mclaren"
+      ],
+      "BEA": [
+        "bearman",
+        "haas"
+      ]
+    },
+    "practice": {
+      "NOR": [
+        90.288,
+        93.026
+      ],
+      "VER": [
+        90.24,
+        93.88
+      ],
+      "BOR": [
+        91.035,
+        93.545
+      ],
+      "HAD": [
+        90.338,
+        93.822
+      ],
+      "GAS": [
+        92.195,
+        93.657
+      ],
+      "PER": [
+        92.241,
+        95.322
+      ],
+      "ANT": [
+        89.473,
+        92.618
+      ],
+      "ALO": [
+        92.957,
+        94.771
+      ],
+      "LEC": [
+        89.859,
+        91.841
+      ],
+      "STR": [
+        93.13,
+        94.789
+      ],
+      "ALB": [
+        91.697,
+        93.947
+      ],
+      "HUL": [
+        90.743,
+        92.881
+      ],
+      "LAW": [
+        90.85,
+        94.141
+      ],
+      "OCO": [
+        91.684,
+        94.426
+      ],
+      "LIN": [
+        91.339,
+        94.463
+      ],
+      "COL": [
+        90.966,
+        93.774
+      ],
+      "HAM": [
+        89.26,
+        91.873
+      ],
+      "SAI": [
+        91.684,
+        93.888
+      ],
+      "RUS": [
+        89.938,
+        92.991
+      ],
+      "BOT": [
+        92.15,
+        95.737
+      ],
+      "PIA": [
+        90.147,
+        91.436
+      ],
+      "BEA": [
+        91.373,
+        94.301
+      ]
+    },
+    "practice_end": "2026-07-03T12:30:00+00:00",
+    "sprint": [
+      "ANT",
+      "HAM",
+      "NOR",
+      "RUS",
+      "LEC",
+      "VER",
+      "PIA",
+      "LAW",
+      "HAD",
+      "LIN",
+      "GAS",
+      "COL",
+      "BOR",
+      "BEA",
+      "HUL",
+      "OCO",
+      "SAI",
+      "ALB",
+      "BOT",
+      "ALO",
+      "STR",
+      "PER"
+    ],
+    "sprint_end": "2026-07-04T12:00:00+00:00",
+    "quali_start": "2026-07-04T15:00:00+00:00",
+    "quali_end": "2026-07-04T16:00:00+00:00",
+    "qualifying": [
+      "ANT",
+      "LEC",
+      "HAM",
+      "RUS",
+      "HAD",
+      "NOR",
+      "VER",
+      "PIA",
+      "LIN",
+      "LAW",
+      "BOR",
+      "GAS",
+      "HUL",
+      "BEA",
+      "SAI",
+      "ALB",
+      "OCO",
+      "BOT",
+      "COL",
+      "PER",
+      "STR",
+      "ALO"
+    ],
+    "grid": [
+      "ANT",
+      "LEC",
+      "HAM",
+      "RUS",
+      "HAD",
+      "NOR",
+      "VER",
+      "PIA",
+      "LIN",
+      "LAW",
+      "BOR",
+      "HUL",
+      "BEA",
+      "SAI",
+      "GAS",
+      "ALB",
+      "OCO",
+      "BOT",
+      "COL",
+      "PER",
+      "ALO",
+      "STR"
+    ],
+    "published": "2026-07-05T13:01:00+00:00",
+    "url": "https://www.fia.com/system/files/decision-document/2026_british_grand_prix_-_final_starting_grid.pdf",
+    "sessions": [
+      11316,
+      11321,
+      11322
+    ],
+    "updates": [
+      {
+        "issued": "2026-07-05T12:52:00+00:00",
+        "title": "Doc 69 - Parts and parameters been replaced and or changed during Race Parc Ferm\u00e9",
+        "url": "https://www.fia.com/system/files/decision-document/2026_british_grand_prix_-_parts_and_parameters_been_replaced_and_or_changed_during_race_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-07-05T11:48:00+00:00",
+        "title": "Doc 68 - Infringement - Car 18 - PU Elements changed",
+        "url": "https://www.fia.com/system/files/decision-document/2026_british_grand_prix_-_infringement_-_car_18_-_pu_elements_changed.pdf"
+      },
+      {
+        "issued": "2026-07-04T18:25:00+00:00",
+        "title": "Doc 63 - Final Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_british_grand_prix_-_final_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-07-04T16:22:00+00:00",
+        "title": "Doc 53 - Provisional Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_british_grand_prix_-_provisional_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-07-04T15:03:00+00:00",
+        "title": "Doc 49 - New PU Elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_british_grand_prix_-_new_pu_elements_for_this_competition_0.pdf"
+      },
+      {
+        "issued": "2026-07-04T09:58:00+00:00",
+        "title": "Doc 36 - Parts and parameters been replaced and or changed during Sprint Parc Ferm\u00e9",
+        "url": "https://www.fia.com/system/files/decision-document/2026_british_grand_prix_-_parts_and_parameters_been_replaced_and_or_changed_during_sprint_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-07-04T09:55:00+00:00",
+        "title": "Doc 35 - Infringement - Car 23 - Changes made during Parc Ferme",
+        "url": "https://www.fia.com/system/files/decision-document/2026_british_grand_prix_-_infringement_-_car_23_-_changes_made_during_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-07-04T09:28:00+00:00",
+        "title": "Doc 34 - Parc Ferm\u00e9 Issues",
+        "url": "https://www.fia.com/system/files/decision-document/2026_british_grand_prix_-_parc_ferme_issues.pdf"
+      },
+      {
+        "issued": "2026-07-03T19:00:00+00:00",
+        "title": "Doc 30 - Final Sprint Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_british_grand_prix_-_final_sprint_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-07-03T16:30:00+00:00",
+        "title": "Doc 19 - Provisional Sprint Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_british_grand_prix_-_provisional_sprint_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-07-03T11:37:00+00:00",
+        "title": "Doc 14 - New PU Elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_british_grand_prix_-_new_pu_elements_for_this_competition.pdf"
+      },
+      {
+        "issued": "2026-07-03T09:00:00+00:00",
+        "title": "Doc 13 - Car Presentation Submissions",
+        "url": "https://www.fia.com/system/files/decision-document/2026_british_grand_prix_-_car_presentation_submissions.pdf"
+      },
+      {
+        "issued": "2026-07-03T08:05:00+00:00",
+        "title": "Doc 9 - PU elements used per driver up to now",
+        "url": "https://www.fia.com/system/files/decision-document/2026_british_grand_prix_-_pu_elements_used_per_driver_up_to_now.pdf"
+      },
+      {
+        "issued": "2026-07-02T18:04:00+00:00",
+        "title": "Doc 7 - Power Unit Information",
+        "url": "https://www.fia.com/system/files/decision-document/2026_british_grand_prix_-_power_unit_information.pdf"
+      }
+    ]
+  },
+  {
+    "day": "2026-07-19",
+    "venue": "Spa-Francorchamps",
+    "start": "2026-07-19T13:00:00+00:00",
+    "seats": {
+      "NOR": [
+        "norris",
+        "mclaren"
+      ],
+      "VER": [
+        "max_verstappen",
+        "red_bull"
+      ],
+      "BOR": [
+        "bortoleto",
+        "audi"
+      ],
+      "HAD": [
+        "hadjar",
+        "red_bull"
+      ],
+      "GAS": [
+        "gasly",
+        "alpine"
+      ],
+      "PER": [
+        "perez",
+        "cadillac"
+      ],
+      "ANT": [
+        "antonelli",
+        "mercedes"
+      ],
+      "ALO": [
+        "alonso",
+        "aston_martin"
+      ],
+      "LEC": [
+        "leclerc",
+        "ferrari"
+      ],
+      "STR": [
+        "stroll",
+        "aston_martin"
+      ],
+      "ALB": [
+        "albon",
+        "williams"
+      ],
+      "HUL": [
+        "hulkenberg",
+        "audi"
+      ],
+      "LAW": [
+        "lawson",
+        "rb"
+      ],
+      "OCO": [
+        "ocon",
+        "haas"
+      ],
+      "LIN": [
+        "arvid_lindblad",
+        "rb"
+      ],
+      "COL": [
+        "colapinto",
+        "alpine"
+      ],
+      "HAM": [
+        "hamilton",
+        "ferrari"
+      ],
+      "SAI": [
+        "sainz",
+        "williams"
+      ],
+      "RUS": [
+        "russell",
+        "mercedes"
+      ],
+      "BOT": [
+        "bottas",
+        "cadillac"
+      ],
+      "PIA": [
+        "piastri",
+        "mclaren"
+      ],
+      "BEA": [
+        "bearman",
+        "haas"
+      ]
+    },
+    "practice": {
+      "NOR": [
+        106.129,
+        108.791
+      ],
+      "VER": [
+        106.138,
+        107.002
+      ],
+      "BOR": [
+        107.049,
+        108.492
+      ],
+      "HAD": [
+        107.096,
+        111.8
+      ],
+      "GAS": [
+        107.949,
+        111.853
+      ],
+      "PER": [
+        108.99,
+        112.275
+      ],
+      "ANT": [
+        105.99,
+        106.255
+      ],
+      "ALO": [
+        110.155,
+        111.369
+      ],
+      "LEC": [
+        106.75,
+        107.238
+      ],
+      "STR": [
+        110.631,
+        111.279
+      ],
+      "ALB": [
+        107.99,
+        110.999
+      ],
+      "HUL": [
+        106.924,
+        110.123
+      ],
+      "LAW": [
+        107.294,
+        109.832
+      ],
+      "OCO": [
+        108.73,
+        112.107
+      ],
+      "LIN": [
+        107.176,
+        110.106
+      ],
+      "COL": [
+        107.904,
+        112.06
+      ],
+      "HAM": [
+        106.382,
+        109.733
+      ],
+      "SAI": [
+        108.692,
+        111.103
+      ],
+      "RUS": [
+        106.357,
+        107.163
+      ],
+      "BOT": [
+        108.644,
+        112.608
+      ],
+      "PIA": [
+        106.785,
+        109.237
+      ],
+      "BEA": [
+        107.92,
+        111.902
+      ]
+    },
+    "practice_end": "2026-07-18T11:30:00+00:00",
+    "sprint": [],
+    "sprint_end": null,
+    "quali_start": "2026-07-18T14:00:00+00:00",
+    "quali_end": "2026-07-18T15:00:00+00:00",
+    "qualifying": [
+      "ANT",
+      "VER",
+      "NOR",
+      "RUS",
+      "LEC",
+      "HAM",
+      "PIA",
+      "LIN",
+      "BOR",
+      "HAD",
+      "LAW",
+      "GAS",
+      "COL",
+      "HUL",
+      "SAI",
+      "BEA",
+      "ALB",
+      "OCO",
+      "BOT",
+      "PER",
+      "ALO",
+      "STR"
+    ],
+    "grid": [
+      "ANT",
+      "VER",
+      "RUS",
+      "LEC",
+      "HAM",
+      "PIA",
+      "LIN",
+      "BOR",
+      "LAW",
+      "GAS",
+      "COL",
+      "HUL",
+      "NOR",
+      "BEA",
+      "ALB",
+      "OCO",
+      "BOT",
+      "PER",
+      "SAI",
+      "STR",
+      "HAD",
+      "ALO"
+    ],
+    "published": "2026-07-19T12:00:00+00:00",
+    "url": "https://www.fia.com/system/files/decision-document/2026_belgian_grand_prix_-_final_starting_grid.pdf",
+    "sessions": [
+      11329,
+      11330
+    ],
+    "updates": [
+      {
+        "issued": "2026-07-19T10:22:00+00:00",
+        "title": "Doc 54 - Infringement - Car 55 - Change to PU elements",
+        "url": "https://www.fia.com/system/files/decision-document/2026_belgian_grand_prix_-_infringement_-_car_55_-_change_to_pu_elements.pdf"
+      },
+      {
+        "issued": "2026-07-19T09:59:00+00:00",
+        "title": "Doc 53 - New PU Elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_belgian_grand_prix_-_new_pu_elements_for_this_competition_1.pdf"
+      },
+      {
+        "issued": "2026-07-18T18:06:00+00:00",
+        "title": "Doc 49 - Final Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_belgian_grand_prix_-_final_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-07-18T15:23:00+00:00",
+        "title": "Doc 46 - Provisional Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_belgian_grand_prix_-_provisional_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-07-18T13:52:00+00:00",
+        "title": "Doc 45 - Corrected Infringement - Car 14 - Change to PU elements",
+        "url": "https://www.fia.com/system/files/decision-document/2026_belgian_grand_prix_-_corrected_infringement_-_car_14_-_change_to_pu_elements.pdf"
+      },
+      {
+        "issued": "2026-07-18T13:51:00+00:00",
+        "title": "Doc 44 - Corrected Infringement - Car 6 - Changes to PU elements",
+        "url": "https://www.fia.com/system/files/decision-document/2026_belgian_grand_prix_-_corrected_infringement_-_car_6_-_changes_to_pu_elements.pdf"
+      },
+      {
+        "issued": "2026-07-18T10:50:00+00:00",
+        "title": "Doc 36 - New PU Elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_belgian_grand_prix_-_new_pu_elements_for_this_competition_0.pdf"
+      },
+      {
+        "issued": "2026-07-17T11:43:00+00:00",
+        "title": "Doc 14 - New PU Elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_belgian_grand_prix_-_new_pu_elements_for_this_competition.pdf"
+      },
+      {
+        "issued": "2026-07-17T10:17:00+00:00",
+        "title": "Doc 12 - Car Presentation Submissions",
+        "url": "https://www.fia.com/system/files/decision-document/2026_belgian_grand_prix_-_car_presentation_submissions.pdf"
+      },
+      {
+        "issued": "2026-07-17T08:42:00+00:00",
+        "title": "Doc 8 - PU elements used per driver up to now",
+        "url": "https://www.fia.com/system/files/decision-document/2026_belgian_grand_prix_-_pu_elements_used_per_driver_up_to_now.pdf"
+      },
+      {
+        "issued": "2026-07-16T11:17:00+00:00",
+        "title": "Doc 4 - Power Unit Information",
+        "url": "https://www.fia.com/system/files/decision-document/2026_belgian_grand_prix_-_power_unit_information.pdf"
+      }
+    ]
+  },
+  {
+    "day": "2026-07-26",
+    "venue": "Budapest",
+    "start": "2026-07-26T13:00:00+00:00",
+    "seats": {
+      "NOR": [
+        "norris",
+        "mclaren"
+      ],
+      "VER": [
+        "max_verstappen",
+        "red_bull"
+      ],
+      "BOR": [
+        "bortoleto",
+        "audi"
+      ],
+      "HAD": [
+        "hadjar",
+        "red_bull"
+      ],
+      "GAS": [
+        "gasly",
+        "alpine"
+      ],
+      "PER": [
+        "perez",
+        "cadillac"
+      ],
+      "ANT": [
+        "antonelli",
+        "mercedes"
+      ],
+      "ALO": [
+        "alonso",
+        "aston_martin"
+      ],
+      "LEC": [
+        "leclerc",
+        "ferrari"
+      ],
+      "STR": [
+        "stroll",
+        "aston_martin"
+      ],
+      "ALB": [
+        "albon",
+        "williams"
+      ],
+      "HUL": [
+        "hulkenberg",
+        "audi"
+      ],
+      "LAW": [
+        "lawson",
+        "rb"
+      ],
+      "OCO": [
+        "ocon",
+        "haas"
+      ],
+      "LIN": [
+        "arvid_lindblad",
+        "rb"
+      ],
+      "COL": [
+        "colapinto",
+        "alpine"
+      ],
+      "HAM": [
+        "hamilton",
+        "ferrari"
+      ],
+      "SAI": [
+        "sainz",
+        "williams"
+      ],
+      "RUS": [
+        "russell",
+        "mercedes"
+      ],
+      "BOT": [
+        "bottas",
+        "cadillac"
+      ],
+      "PIA": [
+        "piastri",
+        "mclaren"
+      ],
+      "BEA": [
+        "bearman",
+        "haas"
+      ]
+    },
+    "practice": {
+      "NOR": [
+        77.939,
+        79.062
+      ],
+      "VER": [
+        78.656,
+        79.126
+      ],
+      "BOR": [
+        79.338,
+        80.573
+      ],
+      "HAD": [
+        78.943,
+        79.069
+      ],
+      "GAS": [
+        79.723,
+        80.546
+      ],
+      "ANT": [
+        78.068,
+        78.533
+      ],
+      "ALO": [
+        80.393,
+        81.563
+      ],
+      "LEC": [
+        78.291,
+        79.771
+      ],
+      "STR": [
+        80.933,
+        81.63
+      ],
+      "ALB": [
+        80.623,
+        81.068
+      ],
+      "HUL": [
+        79.16,
+        82.067
+      ],
+      "LAW": [
+        79.088,
+        81.612
+      ],
+      "OCO": [
+        80.295,
+        80.849
+      ],
+      "LIN": [
+        79.895,
+        79.984
+      ],
+      "COL": [
+        80.055,
+        83.606
+      ],
+      "HAM": [
+        78.056,
+        80.516
+      ],
+      "SAI": [
+        80.66,
+        81.596
+      ],
+      "RUS": [
+        78.541,
+        79.078
+      ],
+      "BOT": [
+        81.299,
+        81.784
+      ],
+      "PIA": [
+        78.438,
+        79.236
+      ],
+      "BEA": [
+        80.312,
+        80.72
+      ]
+    },
+    "practice_end": "2026-07-25T11:30:00+00:00",
+    "sprint": [],
+    "sprint_end": null,
+    "quali_start": "2026-07-25T14:00:00+00:00",
+    "quali_end": "2026-07-25T15:00:00+00:00",
+    "qualifying": [
+      "NOR",
+      "HAM",
+      "LEC",
+      "ANT",
+      "PIA",
+      "VER",
+      "RUS",
+      "HAD",
+      "LIN",
+      "HUL",
+      "LAW",
+      "GAS",
+      "COL",
+      "BOR",
+      "OCO",
+      "ALO",
+      "BEA",
+      "SAI",
+      "ALB",
+      "STR",
+      "BOT",
+      "PER"
+    ],
+    "grid": [
+      "NOR",
+      "LEC",
+      "PIA",
+      "VER",
+      "HAM",
+      "RUS",
+      "ANT",
+      "HAD",
+      "LIN",
+      "HUL",
+      "LAW",
+      "GAS",
+      "COL",
+      "BOR",
+      "OCO",
+      "ALO",
+      "BEA",
+      "SAI",
+      "ALB",
+      "STR",
+      "BOT"
+    ],
+    "published": "2026-07-26T12:00:00+00:00",
+    "url": "https://www.fia.com/system/files/decision-document/2026_hungarian_grand_prix_-_final_starting_grid.pdf",
+    "sessions": [
+      11337,
+      11338
+    ],
+    "updates": [
+      {
+        "issued": "2026-07-26T10:38:00+00:00",
+        "title": "Doc 50 - Infringement - Car 11 - Changes made under Parc Ferme",
+        "url": "https://www.fia.com/system/files/decision-document/2026_hungarian_grand_prix_-_infringement_-_car_11_-_changes_made_under_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-07-25T17:55:00+00:00",
+        "title": "Doc 45 - Final Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_hungarian_grand_prix_-_final_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-07-25T15:21:00+00:00",
+        "title": "Doc 31 - Provisional Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_hungarian_grand_prix_-_provisional_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-07-24T11:35:00+00:00",
+        "title": "Doc 12 - New PU Elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_hungarian_grand_prix_-_new_pu_elements_for_this_competition.pdf"
+      },
+      {
+        "issued": "2026-07-24T10:54:00+00:00",
+        "title": "Doc 9 - Car Presentation Submissions",
+        "url": "https://www.fia.com/system/files/decision-document/2026_hungarian_grand_prix_-_car_presentation_submissions.pdf"
+      },
+      {
+        "issued": "2026-07-24T10:41:00+00:00",
+        "title": "Doc 7 - PU Elements used per Driver up to now",
+        "url": "https://www.fia.com/system/files/decision-document/2026_hungarian_grand_prix_-_pu_elements_used_per_driver_up_to_now.pdf"
+      },
+      {
+        "issued": "2026-07-22T17:37:00+00:00",
+        "title": "Doc 3 - Power Unit Information",
+        "url": "https://www.fia.com/system/files/decision-document/2026_hungarian_grand_prix_-_power_unit_information.pdf"
+      }
+    ]
+  },
+  {
+    "day": "2026-08-23",
+    "venue": "Zandvoort",
+    "start": "2026-08-23T13:00:00+00:00",
+    "seats": {
+      "NOR": [
+        "norris",
+        "mclaren"
+      ],
+      "VER": [
+        "max_verstappen",
+        "red_bull"
+      ],
+      "BOR": [
+        "bortoleto",
+        "audi"
+      ],
+      "GAS": [
+        "gasly",
+        "alpine"
+      ],
+      "PER": [
+        "perez",
+        "cadillac"
+      ],
+      "ANT": [
+        "antonelli",
+        "mercedes"
+      ],
+      "ALO": [
+        "alonso",
+        "aston_martin"
+      ],
+      "LEC": [
+        "leclerc",
+        "ferrari"
+      ],
+      "STR": [
+        "stroll",
+        "aston_martin"
+      ],
+      "TSU": [
+        "tsunoda",
+        "rb"
+      ],
+      "ALB": [
+        "albon",
+        "williams"
+      ],
+      "HUL": [
+        "hulkenberg",
+        "audi"
+      ],
+      "LAW": [
+        "lawson",
+        "red_bull"
+      ],
+      "OCO": [
+        "ocon",
+        "haas"
+      ],
+      "LIN": [
+        "arvid_lindblad",
+        "rb"
+      ],
+      "COL": [
+        "colapinto",
+        "alpine"
+      ],
+      "HAM": [
+        "hamilton",
+        "ferrari"
+      ],
+      "SAI": [
+        "sainz",
+        "williams"
+      ],
+      "RUS": [
+        "russell",
+        "mercedes"
+      ],
+      "BOT": [
+        "bottas",
+        "cadillac"
+      ],
+      "PIA": [
+        "piastri",
+        "mclaren"
+      ],
+      "BEA": [
+        "bearman",
+        "haas"
+      ]
+    },
+    "practice": {
+      "NOR": [
+        73.07,
+        75.8
+      ],
+      "VER": [
+        74.325,
+        76.852
+      ],
+      "BOR": [
+        73.992,
+        75.998
+      ],
+      "GAS": [
+        73.911,
+        77.126
+      ],
+      "PER": [
+        75.7,
+        77.807
+      ],
+      "ANT": [
+        72.949,
+        76.239
+      ],
+      "ALO": [
+        74.511,
+        76.386
+      ],
+      "LEC": [
+        73.238,
+        75.764
+      ],
+      "STR": [
+        75.199,
+        77.174
+      ],
+      "TSU": [
+        75.11,
+        77.322
+      ],
+      "ALB": [
+        75.357,
+        77.437
+      ],
+      "HUL": [
+        73.784,
+        76.652
+      ],
+      "LAW": [
+        74.861,
+        75.803
+      ],
+      "OCO": [
+        74.897,
+        77.454
+      ],
+      "LIN": [
+        74.285,
+        78.008
+      ],
+      "COL": [
+        74.826,
+        77.617
+      ],
+      "HAM": [
+        73.139,
+        75.672
+      ],
+      "SAI": [
+        76.345,
+        77.773
+      ],
+      "RUS": [
+        73.074,
+        76.212
+      ],
+      "BOT": [
+        75.58,
+        77.238
+      ],
+      "PIA": [
+        73.608,
+        76.154
+      ],
+      "BEA": [
+        74.874,
+        77.529
+      ]
+    },
+    "practice_end": "2026-08-21T11:30:00+00:00",
+    "sprint": [
+      "RUS",
+      "LEC",
+      "NOR",
+      "ANT",
+      "PIA",
+      "VER",
+      "HAM",
+      "GAS",
+      "BOR",
+      "LIN",
+      "LAW",
+      "COL",
+      "TSU",
+      "OCO",
+      "BEA",
+      "ALB",
+      "STR",
+      "ALO",
+      "BOT",
+      "SAI",
+      "PER",
+      "HUL"
+    ],
+    "sprint_end": "2026-08-22T11:00:00+00:00",
+    "quali_start": "2026-08-22T14:00:00+00:00",
+    "quali_end": "2026-08-22T15:00:00+00:00",
+    "qualifying": [
+      "NOR",
+      "RUS",
+      "ANT",
+      "PIA",
+      "HAM",
+      "LEC",
+      "VER",
+      "LAW",
+      "BOR",
+      "LIN",
+      "GAS",
+      "TSU",
+      "HUL",
+      "COL",
+      "OCO",
+      "ALB",
+      "SAI",
+      "ALO",
+      "STR",
+      "BEA",
+      "BOT",
+      "PER"
+    ],
+    "grid": [
+      "NOR",
+      "RUS",
+      "ANT",
+      "PIA",
+      "HAM",
+      "LEC",
+      "VER",
+      "LAW",
+      "BOR",
+      "LIN",
+      "GAS",
+      "TSU",
+      "HUL",
+      "COL",
+      "OCO",
+      "ALB",
+      "SAI",
+      "ALO",
+      "STR",
+      "BEA",
+      "BOT"
+    ],
+    "published": "2026-08-23T12:00:00+00:00",
+    "url": "https://www.fia.com/system/files/decision-document/2026_dutch_grand_prix_-_final_starting_grid.pdf",
+    "sessions": [
+      11343,
+      11348,
+      11349
+    ],
+    "updates": [
+      {
+        "issued": "2026-08-23T10:34:00+00:00",
+        "title": "Doc 59 - Infringement - Car 11 - Changes made in Parc Ferme",
+        "url": "https://www.fia.com/system/files/decision-document/2026_dutch_grand_prix_-_infringement_-_car_11_-_changes_made_in_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-08-23T10:15:00+00:00",
+        "title": "Doc 58 - Parc Ferme Issues",
+        "url": "https://www.fia.com/system/files/decision-document/2026_dutch_grand_prix_-_parc_ferme_issues_0.pdf"
+      },
+      {
+        "issued": "2026-08-22T17:40:00+00:00",
+        "title": "Doc 54 - Final Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_dutch_grand_prix_-_final_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-08-22T15:15:00+00:00",
+        "title": "Doc 49 - Provisional Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_dutch_grand_prix_-_provisional_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-08-22T15:02:00+00:00",
+        "title": "Doc 46 - New PU Elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_dutch_grand_prix_-_new_pu_elements_for_this_competition_0.pdf"
+      },
+      {
+        "issued": "2026-08-22T09:00:00+00:00",
+        "title": "Doc 31 - Parts and Parameters been replaced and or changed during the Sprint Parc Ferme",
+        "url": "https://www.fia.com/system/files/decision-document/2026_dutch_grand_prix_-_parts_and_parameters_been_replaced_and_or_changed_during_the_sprint_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-08-22T08:45:00+00:00",
+        "title": "Doc 30 - Infringement - Car 14 - Changes made during Parc Ferme",
+        "url": "https://www.fia.com/system/files/decision-document/2026_dutch_grand_prix_-_infringement_-_car_14_-_changes_made_during_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-08-22T08:44:00+00:00",
+        "title": "Doc 29 - Infringement - Car 55 - Changes made during Parc Ferme",
+        "url": "https://www.fia.com/system/files/decision-document/2026_dutch_grand_prix_-_infringement_-_car_55_-_changes_made_during_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-08-22T08:15:00+00:00",
+        "title": "Doc 28 - Parc Ferm\u00e9 Issues",
+        "url": "https://www.fia.com/system/files/decision-document/2026_dutch_grand_prix_-_parc_ferme_issues.pdf"
+      },
+      {
+        "issued": "2026-08-21T17:56:00+00:00",
+        "title": "Doc 24 - Final Sprint Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_dutch_grand_prix_-_final_sprint_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-08-21T15:40:00+00:00",
+        "title": "Doc 18 - Provisional Sprint Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_dutch_grand_prix_-_provisional_sprint_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-08-21T12:12:00+00:00",
+        "title": "Doc 12 - New PU Elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_dutch_grand_prix_-_new_pu_elements_for_this_competition.pdf"
+      },
+      {
+        "issued": "2026-08-21T08:02:00+00:00",
+        "title": "Doc 10 - Car Presentation Submissions",
+        "url": "https://www.fia.com/system/files/decision-document/2026_dutch_grand_prix_-_car_presentation_submissions.pdf"
+      },
+      {
+        "issued": "2026-08-21T06:02:00+00:00",
+        "title": "Doc 7 - PU Elements used per Driver up to now",
+        "url": "https://www.fia.com/system/files/decision-document/2026_dutch_grand_prix_-_pu_elements_used_per_driver_up_to_now.pdf"
+      }
+    ]
+  },
+  {
+    "day": "2026-09-06",
+    "venue": "Monza",
+    "start": "2026-09-06T13:00:00+00:00",
+    "seats": {
+      "NOR": [
+        "norris",
+        "mclaren"
+      ],
+      "VER": [
+        "max_verstappen",
+        "red_bull"
+      ],
+      "BOR": [
+        "bortoleto",
+        "audi"
+      ],
+      "GAS": [
+        "gasly",
+        "alpine"
+      ],
+      "PER": [
+        "perez",
+        "cadillac"
+      ],
+      "ANT": [
+        "antonelli",
+        "mercedes"
+      ],
+      "ALO": [
+        "alonso",
+        "aston_martin"
+      ],
+      "LEC": [
+        "leclerc",
+        "ferrari"
+      ],
+      "STR": [
+        "stroll",
+        "aston_martin"
+      ],
+      "TSU": [
+        "tsunoda",
+        "rb"
+      ],
+      "ALB": [
+        "albon",
+        "williams"
+      ],
+      "HUL": [
+        "hulkenberg",
+        "audi"
+      ],
+      "LAW": [
+        "lawson",
+        "red_bull"
+      ],
+      "OCO": [
+        "ocon",
+        "haas"
+      ],
+      "LIN": [
+        "arvid_lindblad",
+        "rb"
+      ],
+      "COL": [
+        "colapinto",
+        "alpine"
+      ],
+      "HAM": [
+        "hamilton",
+        "ferrari"
+      ],
+      "SAI": [
+        "sainz",
+        "williams"
+      ],
+      "RUS": [
+        "russell",
+        "mercedes"
+      ],
+      "BOT": [
+        "bottas",
+        "cadillac"
+      ],
+      "PIA": [
+        "piastri",
+        "mclaren"
+      ],
+      "BEA": [
+        "bearman",
+        "haas"
+      ]
+    },
+    "practice": {
+      "NOR": [
+        82.625,
+        83.147
+      ],
+      "VER": [
+        82.569,
+        83.278
+      ],
+      "BOR": [
+        83.298,
+        83.727
+      ],
+      "GAS": [
+        82.898,
+        84.648
+      ],
+      "PER": [
+        85.031,
+        85.778
+      ],
+      "ANT": [
+        82.58,
+        82.864
+      ],
+      "ALO": [
+        84.919,
+        85.261
+      ],
+      "LEC": [
+        82.708,
+        83.018
+      ],
+      "STR": [
+        85.555,
+        86.136
+      ],
+      "TSU": [
+        83.817,
+        84.714
+      ],
+      "ALB": [
+        84.437,
+        86.004
+      ],
+      "HUL": [
+        83.126,
+        84.285
+      ],
+      "LAW": [
+        83.203,
+        85.301
+      ],
+      "OCO": [
+        84.02,
+        85.284
+      ],
+      "LIN": [
+        82.724,
+        84.47
+      ],
+      "COL": [
+        83.101,
+        85.072
+      ],
+      "HAM": [
+        82.445,
+        83.111
+      ],
+      "SAI": [
+        83.875,
+        85.482
+      ],
+      "RUS": [
+        82.219,
+        82.575
+      ],
+      "BOT": [
+        85.004,
+        85.154
+      ],
+      "PIA": [
+        82.773,
+        83.342
+      ],
+      "BEA": [
+        83.585,
+        84.663
+      ]
+    },
+    "practice_end": "2026-09-05T11:30:00+00:00",
+    "sprint": [],
+    "sprint_end": null,
+    "quali_start": "2026-09-05T14:00:00+00:00",
+    "quali_end": "2026-09-05T15:00:00+00:00",
+    "qualifying": [
+      "GAS",
+      "RUS",
+      "PIA",
+      "LEC",
+      "HAM",
+      "VER",
+      "ANT",
+      "COL",
+      "NOR",
+      "LIN",
+      "BOR",
+      "BEA",
+      "HUL",
+      "LAW",
+      "SAI",
+      "OCO",
+      "TSU",
+      "ALB",
+      "BOT",
+      "PER",
+      "ALO",
+      "STR"
+    ],
+    "grid": [
+      "GAS",
+      "RUS",
+      "LEC",
+      "HAM",
+      "VER",
+      "PIA",
+      "COL",
+      "NOR",
+      "LIN",
+      "BOR",
+      "BEA",
+      "HUL",
+      "SAI",
+      "OCO",
+      "TSU",
+      "BOT",
+      "PER",
+      "STR",
+      "ANT",
+      "ALB"
+    ],
+    "published": "2026-09-06T12:00:00+00:00",
+    "url": "https://www.fia.com/system/files/decision-document/2026_italian_grand_prix_-_final_starting_grid.pdf",
+    "sessions": [
+      11356,
+      11357
+    ],
+    "updates": [
+      {
+        "issued": "2026-09-06T11:51:00+00:00",
+        "title": "Doc 58 - Parts and Parameters been replaced and or changed during Parc Ferme",
+        "url": "https://www.fia.com/system/files/decision-document/2026_italian_grand_prix_-_parts_and_parameters_been_replaced_and_or_changed_during_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-09-06T11:01:00+00:00",
+        "title": "Doc 57 - Infringement - Car 30 - Changes made under parc ferme",
+        "url": "https://www.fia.com/system/files/decision-document/2026_italian_grand_prix_-_infringement_-_car_30_-_changes_made_under_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-09-06T10:54:00+00:00",
+        "title": "Doc 56 - Infringement - Car 14 - PU elements changed during Parc Ferme",
+        "url": "https://www.fia.com/system/files/decision-document/2026_italian_grand_prix_-_infringement_-_car_14_-_pu_elements_changed_during_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-09-06T10:00:00+00:00",
+        "title": "Doc 54 - Parc Ferme Issues",
+        "url": "https://www.fia.com/system/files/decision-document/2026_italian_grand_prix_-_parc_ferme_issues.pdf"
+      },
+      {
+        "issued": "2026-09-05T18:42:00+00:00",
+        "title": "Doc 50 - Final Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_italian_grand_prix_-_final_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-09-05T15:17:00+00:00",
+        "title": "Doc 44 - Provisional Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_italian_grand_prix_-_provisional_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-09-05T15:02:00+00:00",
+        "title": "Doc 41 - Infringement - Car 30 - Change to PU elements",
+        "url": "https://www.fia.com/system/files/decision-document/2026_italian_grand_prix_-_infringement_-_car_30_-_change_to_pu_elements.pdf"
+      },
+      {
+        "issued": "2026-09-05T13:37:00+00:00",
+        "title": "Doc 33 - New PU Elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_italian_grand_prix_-_new_pu_elements_for_this_competition_1.pdf"
+      },
+      {
+        "issued": "2026-09-04T15:11:00+00:00",
+        "title": "Doc 20 - Infringement - Car 23 - Changes to PU elements",
+        "url": "https://www.fia.com/system/files/decision-document/2026_italian_grand_prix_-_infringement_-_car_23_-_changes_to_pu_elements.pdf"
+      },
+      {
+        "issued": "2026-09-04T15:10:00+00:00",
+        "title": "Doc 19 - Infringement - Car 12 - Changes to PU elements",
+        "url": "https://www.fia.com/system/files/decision-document/2026_italian_grand_prix_-_infringement_-_car_12_-_changes_to_pu_elements.pdf"
+      },
+      {
+        "issued": "2026-09-04T14:07:00+00:00",
+        "title": "Doc 18 - New PU Elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_italian_grand_prix_-_new_pu_elements_for_this_competition_0.pdf"
+      },
+      {
+        "issued": "2026-09-04T10:48:00+00:00",
+        "title": "Doc 13 - New PU Elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_italian_grand_prix_-_new_pu_elements_for_this_competition.pdf"
+      },
+      {
+        "issued": "2026-09-04T07:58:00+00:00",
+        "title": "Doc 10 - Car Presentation Submissions",
+        "url": "https://www.fia.com/system/files/decision-document/2026_italian_grand_prix_-_car_presentation_submissions.pdf"
+      },
+      {
+        "issued": "2026-09-04T08:06:00+00:00",
+        "title": "Doc 9 - PU Elements used per Driver up to now",
+        "url": "https://www.fia.com/system/files/decision-document/2026_italian_grand_prix_-_pu_elements_used_per_driver_up_to_now.pdf"
+      },
+      {
+        "issued": "2026-09-03T18:50:00+00:00",
+        "title": "Doc 8 - Power Unit Information",
+        "url": "https://www.fia.com/system/files/decision-document/2026_italian_grand_prix_-_power_unit_information.pdf"
+      }
+    ]
+  },
+  {
+    "day": "2026-09-13",
+    "venue": "Madrid",
+    "start": "2026-09-13T13:00:00+00:00",
+    "seats": {
+      "NOR": [
+        "norris",
+        "mclaren"
+      ],
+      "VER": [
+        "max_verstappen",
+        "red_bull"
+      ],
+      "BOR": [
+        "bortoleto",
+        "audi"
+      ],
+      "GAS": [
+        "gasly",
+        "alpine"
+      ],
+      "PER": [
+        "perez",
+        "cadillac"
+      ],
+      "ANT": [
+        "antonelli",
+        "mercedes"
+      ],
+      "ALO": [
+        "alonso",
+        "aston_martin"
+      ],
+      "LEC": [
+        "leclerc",
+        "ferrari"
+      ],
+      "STR": [
+        "stroll",
+        "aston_martin"
+      ],
+      "TSU": [
+        "tsunoda",
+        "rb"
+      ],
+      "ALB": [
+        "albon",
+        "williams"
+      ],
+      "HUL": [
+        "hulkenberg",
+        "audi"
+      ],
+      "LAW": [
+        "lawson",
+        "red_bull"
+      ],
+      "OCO": [
+        "ocon",
+        "haas"
+      ],
+      "LIN": [
+        "arvid_lindblad",
+        "rb"
+      ],
+      "COL": [
+        "colapinto",
+        "alpine"
+      ],
+      "HAM": [
+        "hamilton",
+        "ferrari"
+      ],
+      "SAI": [
+        "sainz",
+        "williams"
+      ],
+      "RUS": [
+        "russell",
+        "mercedes"
+      ],
+      "BOT": [
+        "bottas",
+        "cadillac"
+      ],
+      "PIA": [
+        "piastri",
+        "mclaren"
+      ],
+      "BEA": [
+        "bearman",
+        "haas"
+      ]
+    },
+    "practice": {
+      "NOR": [
+        93.033,
+        93.181
+      ],
+      "VER": [
+        93.172,
+        93.347
+      ],
+      "BOR": [
+        94.288,
+        95.513
+      ],
+      "GAS": [
+        94.971,
+        95.308
+      ],
+      "PER": [
+        96.441,
+        96.676
+      ],
+      "ANT": [
+        92.797,
+        93.26
+      ],
+      "ALO": [
+        95.02,
+        95.678
+      ],
+      "LEC": [
+        92.963,
+        93.258
+      ],
+      "STR": [
+        95.57,
+        96.033
+      ],
+      "TSU": [
+        94.565,
+        94.897
+      ],
+      "ALB": [
+        106.647,
+        106.647
+      ],
+      "HUL": [
+        93.933,
+        94.665
+      ],
+      "LAW": [
+        93.902,
+        94.407
+      ],
+      "OCO": [
+        94.43,
+        95.216
+      ],
+      "LIN": [
+        94.505,
+        94.703
+      ],
+      "COL": [
+        94.346,
+        95.254
+      ],
+      "HAM": [
+        94.284,
+        94.284
+      ],
+      "SAI": [
+        95.464,
+        95.756
+      ],
+      "RUS": [
+        93.499,
+        93.53
+      ],
+      "BOT": [
+        96.67,
+        97.255
+      ],
+      "PIA": [
+        92.986,
+        93.288
+      ],
+      "BEA": [
+        94.481,
+        94.769
+      ]
+    },
+    "practice_end": "2026-09-12T11:30:00+00:00",
+    "sprint": [],
+    "sprint_end": null,
+    "quali_start": "2026-09-12T14:00:00+00:00",
+    "quali_end": "2026-09-12T15:00:00+00:00",
+    "qualifying": [
+      "NOR",
+      "ANT",
+      "VER",
+      "HAM",
+      "LEC",
+      "RUS",
+      "PIA",
+      "LAW",
+      "COL",
+      "LIN",
+      "HUL",
+      "BOR",
+      "OCO",
+      "GAS",
+      "TSU",
+      "ALB",
+      "SAI",
+      "ALO",
+      "PER",
+      "BOT"
+    ],
+    "grid": [
+      "NOR",
+      "ANT",
+      "VER",
+      "HAM",
+      "LEC",
+      "RUS",
+      "PIA",
+      "LAW",
+      "COL",
+      "LIN",
+      "HUL",
+      "BOR",
+      "OCO",
+      "GAS",
+      "TSU",
+      "ALB",
+      "ALO",
+      "PER",
+      "BOT",
+      "SAI",
+      "STR"
+    ],
+    "published": "2026-09-13T12:00:00+00:00",
+    "url": "https://www.fia.com/system/files/decision-document/2026_spanish_grand_prix_-_final_starting_grid.pdf",
+    "sessions": [
+      11364,
+      11365
+    ],
+    "updates": [
+      {
+        "issued": "2026-09-13T11:53:00+00:00",
+        "title": "Doc 64 - Parts and parameters replaced and or changed during Parc Ferme",
+        "url": "https://www.fia.com/system/files/decision-document/2026_spanish_grand_prix_-_parts_and_parameters_replaced_and_or_changed_during_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-09-13T11:20:00+00:00",
+        "title": "Doc 63 - Infringement - Car 87 - PU elements changed during Parc Ferme",
+        "url": "https://www.fia.com/system/files/decision-document/2026_spanish_grand_prix_-_infringement_-_car_87_-_pu_elements_changed_during_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-09-13T09:44:00+00:00",
+        "title": "Doc 60 - Parc Ferme Issues",
+        "url": "https://www.fia.com/system/files/decision-document/2026_spanish_grand_prix_-_parc_ferme_issues.pdf"
+      },
+      {
+        "issued": "2026-09-12T18:50:00+00:00",
+        "title": "Doc 56 - Final Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_spanish_grand_prix_-_final_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-09-12T15:16:00+00:00",
+        "title": "Doc 44 - Provisional Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_spanish_grand_prix_-_provisional_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-09-12T14:56:00+00:00",
+        "title": "Doc 41 - Infringement - Car 18 - PU Elements changed",
+        "url": "https://www.fia.com/system/files/decision-document/2026_spanish_grand_prix_-_infringement_-_car_18_-_pu_elements_changed.pdf"
+      },
+      {
+        "issued": "2026-09-12T10:48:00+00:00",
+        "title": "Doc 30 - New PU elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_spanish_grand_prix_-_new_pu_elements_for_this_competition.pdf"
+      },
+      {
+        "issued": "2026-09-11T20:06:00+00:00",
+        "title": "Doc 25 - Power Unit Information V2",
+        "url": "https://www.fia.com/system/files/decision-document/2026_spanish_grand_prix_-_power_unit_information_v2.pdf"
+      },
+      {
+        "issued": "2026-09-11T09:01:00+00:00",
+        "title": "Doc 11 - Car Presentation Submissions",
+        "url": "https://www.fia.com/system/files/decision-document/2026_spanish_grand_prix_-_car_presentation_submissions.pdf"
+      },
+      {
+        "issued": "2026-09-11T07:50:00+00:00",
+        "title": "Doc 9 - PU Elements used per Driver up to now",
+        "url": "https://www.fia.com/system/files/decision-document/2026_spanish_grand_prix_-_pu_elements_used_per_driver_up_to_now.pdf"
+      },
+      {
+        "issued": "2026-09-10T13:56:00+00:00",
+        "title": "Doc 3 - Power Unit Information",
+        "url": "https://www.fia.com/system/files/decision-document/2026_spanish_grand_prix_-_power_unit_information.pdf"
+      }
+    ]
+  },
+  {
+    "day": "2026-09-26",
+    "venue": "Baku",
+    "start": "2026-09-26T11:00:00+00:00",
+    "seats": {
+      "NOR": [
+        "norris",
+        "mclaren"
+      ],
+      "VER": [
+        "max_verstappen",
+        "red_bull"
+      ],
+      "BOR": [
+        "bortoleto",
+        "audi"
+      ],
+      "HAD": [
+        "hadjar",
+        "red_bull"
+      ],
+      "GAS": [
+        "gasly",
+        "alpine"
+      ],
+      "PER": [
+        "perez",
+        "cadillac"
+      ],
+      "ANT": [
+        "antonelli",
+        "mercedes"
+      ],
+      "ALO": [
+        "alonso",
+        "aston_martin"
+      ],
+      "LEC": [
+        "leclerc",
+        "ferrari"
+      ],
+      "STR": [
+        "stroll",
+        "aston_martin"
+      ],
+      "ALB": [
+        "albon",
+        "williams"
+      ],
+      "HUL": [
+        "hulkenberg",
+        "audi"
+      ],
+      "LAW": [
+        "lawson",
+        "rb"
+      ],
+      "OCO": [
+        "ocon",
+        "haas"
+      ],
+      "LIN": [
+        "arvid_lindblad",
+        "rb"
+      ],
+      "COL": [
+        "colapinto",
+        "alpine"
+      ],
+      "HAM": [
+        "hamilton",
+        "ferrari"
+      ],
+      "SAI": [
+        "sainz",
+        "williams"
+      ],
+      "RUS": [
+        "russell",
+        "mercedes"
+      ],
+      "BOT": [
+        "bottas",
+        "cadillac"
+      ],
+      "PIA": [
+        "piastri",
+        "mclaren"
+      ],
+      "BEA": [
+        "bearman",
+        "haas"
+      ]
+    },
+    "practice": {
+      "NOR": [
+        104.899,
+        105.873
+      ],
+      "VER": [
+        103.922,
+        104.665
+      ],
+      "BOR": [
+        105.854,
+        107.304
+      ],
+      "HAD": [
+        105.176,
+        105.699
+      ],
+      "GAS": [
+        104.637,
+        106.413
+      ],
+      "PER": [
+        106.004,
+        107.081
+      ],
+      "ANT": [
+        104.273,
+        104.922
+      ],
+      "ALO": [
+        106.512,
+        107.387
+      ],
+      "LEC": [
+        104.544,
+        105.431
+      ],
+      "STR": [
+        109.279,
+        109.793
+      ],
+      "ALB": [
+        106.076,
+        107.359
+      ],
+      "HUL": [
+        105.998,
+        107.022
+      ],
+      "LAW": [
+        106.222,
+        107.185
+      ],
+      "OCO": [
+        105.918,
+        106.971
+      ],
+      "LIN": [
+        106.271,
+        107.476
+      ],
+      "COL": [
+        105.592,
+        106.694
+      ],
+      "HAM": [
+        104.033,
+        104.941
+      ],
+      "SAI": [
+        105.605,
+        107.947
+      ],
+      "RUS": [
+        104.021,
+        104.715
+      ],
+      "BOT": [
+        108.587,
+        112.66
+      ],
+      "PIA": [
+        104.746,
+        105.513
+      ],
+      "BEA": [
+        105.692,
+        106.496
+      ]
+    },
+    "practice_end": "2026-09-25T09:30:00+00:00",
+    "sprint": [],
+    "sprint_end": null,
+    "quali_start": "2026-09-25T12:00:00+00:00",
+    "quali_end": "2026-09-25T13:00:00+00:00",
+    "qualifying": [
+      "RUS",
+      "LEC",
+      "PIA",
+      "HAD",
+      "NOR",
+      "HAM",
+      "GAS",
+      "VER",
+      "SAI",
+      "COL",
+      "BEA",
+      "LAW",
+      "ALB",
+      "OCO",
+      "LIN",
+      "ANT",
+      "BOR",
+      "HUL",
+      "ALO",
+      "PER",
+      "STR",
+      "BOT"
+    ],
+    "grid": [
+      "RUS",
+      "LEC",
+      "PIA",
+      "HAD",
+      "NOR",
+      "HAM",
+      "GAS",
+      "VER",
+      "COL",
+      "BEA",
+      "LAW",
+      "ALB",
+      "OCO",
+      "SAI",
+      "LIN",
+      "ANT",
+      "BOR",
+      "HUL",
+      "BOT",
+      "PER",
+      "ALO",
+      "STR"
+    ],
+    "published": "2026-09-26T10:00:00+00:00",
+    "url": "https://www.fia.com/system/files/decision-document/2026_azerbaijan_grand_prix_-_final_starting_grid.pdf",
+    "sessions": [
+      11372,
+      11373
+    ],
+    "updates": [
+      {
+        "issued": "2026-09-26T09:53:00+00:00",
+        "title": "Doc 57 - Parts and Parameters been replaced and or changed during Parc Ferme",
+        "url": "https://www.fia.com/system/files/decision-document/2026_azerbaijan_grand_prix_-_parts_and_parameters_been_replaced_and_or_changed_during_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-09-26T08:08:00+00:00",
+        "title": "Doc 55 - New PU Elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_azerbaijan_grand_prix_-_new_pu_elements_for_this_competition_1.pdf"
+      },
+      {
+        "issued": "2026-09-25T15:56:00+00:00",
+        "title": "Doc 51 - Final Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_azerbaijan_grand_prix_-_final_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-09-25T13:23:00+00:00",
+        "title": "Doc 43 - Provisional Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_azerbaijan_grand_prix_-_provisional_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-09-25T08:48:00+00:00",
+        "title": "Doc 33 - New PU Elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_azerbaijan_grand_prix_-_new_pu_elements_for_this_competition_0.pdf"
+      },
+      {
+        "issued": "2026-09-24T12:10:00+00:00",
+        "title": "Doc 21 - Infringement - Car 18 - PU elements",
+        "url": "https://www.fia.com/system/files/decision-document/2026_azerbaijan_grand_prix_-_infringement_-_car_18_-_pu_elements.pdf"
+      },
+      {
+        "issued": "2026-09-24T12:10:00+00:00",
+        "title": "Doc 20 - Infringement - Car 14 - PU elements",
+        "url": "https://www.fia.com/system/files/decision-document/2026_azerbaijan_grand_prix_-_infringement_-_car_14_-_pu_elements.pdf"
+      },
+      {
+        "issued": "2026-09-24T09:21:00+00:00",
+        "title": "Doc 14 - New PU Elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_azerbaijan_grand_prix_-_new_pu_elements_for_this_competition.pdf"
+      },
+      {
+        "issued": "2026-09-24T06:00:00+00:00",
+        "title": "Doc 11 - Car Presentation Submissions",
+        "url": "https://www.fia.com/system/files/decision-document/2026_azerbaijan_grand_prix_-_car_presentation_submissions.pdf"
+      },
+      {
+        "issued": "2026-09-24T06:35:00+00:00",
+        "title": "Doc 9 - PU Elements used per Driver up to now",
+        "url": "https://www.fia.com/system/files/decision-document/2026_azerbaijan_grand_prix_-_pu_elements_used_per_driver_up_to_now.pdf"
+      },
+      {
+        "issued": "2026-09-23T14:14:00+00:00",
+        "title": "Doc 5 - Power Unit Information",
+        "url": "https://www.fia.com/system/files/decision-document/2026_azerbaijan_grand_prix_-_power_unit_information.pdf"
+      }
+    ]
+  },
+  {
+    "day": "2026-10-04",
+    "venue": "Kuala Lumpur",
+    "start": "2026-10-04T07:00:00+00:00",
+    "seats": {
+      "NOR": [
+        "norris",
+        "mclaren"
+      ],
+      "VER": [
+        "max_verstappen",
+        "red_bull"
+      ],
+      "BOR": [
+        "bortoleto",
+        "audi"
+      ],
+      "HAD": [
+        "hadjar",
+        "red_bull"
+      ],
+      "GAS": [
+        "gasly",
+        "alpine"
+      ],
+      "PER": [
+        "perez",
+        "cadillac"
+      ],
+      "ANT": [
+        "antonelli",
+        "mercedes"
+      ],
+      "ALO": [
+        "alonso",
+        "aston_martin"
+      ],
+      "LEC": [
+        "leclerc",
+        "ferrari"
+      ],
+      "STR": [
+        "stroll",
+        "aston_martin"
+      ],
+      "ALB": [
+        "albon",
+        "williams"
+      ],
+      "HUL": [
+        "hulkenberg",
+        "audi"
+      ],
+      "LAW": [
+        "lawson",
+        "rb"
+      ],
+      "OCO": [
+        "ocon",
+        "haas"
+      ],
+      "LIN": [
+        "arvid_lindblad",
+        "rb"
+      ],
+      "COL": [
+        "colapinto",
+        "alpine"
+      ],
+      "HAM": [
+        "hamilton",
+        "ferrari"
+      ],
+      "SAI": [
+        "sainz",
+        "williams"
+      ],
+      "RUS": [
+        "russell",
+        "mercedes"
+      ],
+      "BOT": [
+        "bottas",
+        "cadillac"
+      ],
+      "PIA": [
+        "piastri",
+        "mclaren"
+      ],
+      "BEA": [
+        "bearman",
+        "haas"
+      ]
+    },
+    "practice": {
+      "NOR": [
+        97.161,
+        98.435
+      ],
+      "VER": [
+        96.58,
+        97.207
+      ],
+      "BOR": [
+        98.204,
+        100.055
+      ],
+      "HAD": [
+        96.86,
+        97.494
+      ],
+      "GAS": [
+        98.241,
+        102.555
+      ],
+      "PER": [
+        100.223,
+        103.838
+      ],
+      "ANT": [
+        96.302,
+        96.924
+      ],
+      "ALO": [
+        98.223,
+        98.368
+      ],
+      "LEC": [
+        97.016,
+        101.208
+      ],
+      "STR": [
+        98.811,
+        98.97
+      ],
+      "ALB": [
+        99.049,
+        102.812
+      ],
+      "HUL": [
+        98.356,
+        99.327
+      ],
+      "LAW": [
+        98.266,
+        99.857
+      ],
+      "OCO": [
+        98.252,
+        98.666
+      ],
+      "LIN": [
+        98.084,
+        104.862
+      ],
+      "COL": [
+        97.92,
+        102.028
+      ],
+      "HAM": [
+        97.041,
+        98.16
+      ],
+      "SAI": [
+        98.716,
+        103.423
+      ],
+      "RUS": [
+        96.912,
+        96.983
+      ],
+      "BOT": [
+        99.931,
+        100.131
+      ],
+      "PIA": [
+        97.366,
+        97.84
+      ],
+      "BEA": [
+        98.692,
+        98.841
+      ]
+    },
+    "practice_end": "2026-10-03T05:30:00+00:00",
+    "sprint": [],
+    "sprint_end": null,
+    "quali_start": "2026-10-03T08:00:00+00:00",
+    "quali_end": "2026-10-03T09:00:00+00:00",
+    "qualifying": [
+      "VER",
+      "HAM",
+      "HAD",
+      "ANT",
+      "LEC",
+      "NOR",
+      "PIA",
+      "RUS",
+      "GAS",
+      "BOR",
+      "LAW",
+      "ALO",
+      "SAI",
+      "STR",
+      "COL",
+      "LIN",
+      "HUL",
+      "BEA",
+      "OCO",
+      "ALB",
+      "BOT",
+      "PER"
+    ],
+    "grid": [
+      "VER",
+      "HAM",
+      "ANT",
+      "LEC",
+      "NOR",
+      "PIA",
+      "RUS",
+      "HAD",
+      "GAS",
+      "BOR",
+      "LAW",
+      "ALO",
+      "SAI",
+      "STR",
+      "HUL",
+      "BEA",
+      "OCO",
+      "ALB",
+      "BOT",
+      "PER",
+      "COL",
+      "LIN"
+    ],
+    "published": "2026-10-04T06:04:00+00:00",
+    "url": "https://www.fia.com/system/files/decision-document/2026_bahrain_grand_prix_in_malaysia_-_final_starting_grid.pdf",
+    "sessions": [
+      11729,
+      11730
+    ],
+    "updates": [
+      {
+        "issued": "2026-10-04T06:03:00+00:00",
+        "title": "Doc 46 - Parts and Parameters been replaced and or changed during Parc Ferme",
+        "url": "https://www.fia.com/system/files/decision-document/2026_bahrain_grand_prix_in_malaysia_-_parts_and_parameters_been_replaced_and_or_changed_during_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-10-03T12:05:00+00:00",
+        "title": "Doc 42 - Final Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_bahrain_grand_prix_in_malaysia_-_final_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-10-03T09:23:00+00:00",
+        "title": "Doc 35 - Provisional Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_bahrain_grand_prix_in_malaysia_-_provisional_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-10-03T04:34:00+00:00",
+        "title": "Doc 30 - New PU Elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_bahrain_grand_prix_in_malaysia_-_new_pu_elements_for_this_competition_0.pdf"
+      },
+      {
+        "issued": "2026-10-02T06:18:00+00:00",
+        "title": "Doc 19 - Infringement - Car 41 - Changes to PU elements",
+        "url": "https://www.fia.com/system/files/decision-document/2026_bahrain_grand_prix_in_malaysia_-_infringement_-_car_41_-_changes_to_pu_elements.pdf"
+      },
+      {
+        "issued": "2026-10-02T06:15:00+00:00",
+        "title": "Doc 18 - Infringement - Car 43 - Changes to PU elements",
+        "url": "https://www.fia.com/system/files/decision-document/2026_bahrain_grand_prix_in_malaysia_-_infringement_-_car_43_-_changes_to_pu_elements.pdf"
+      },
+      {
+        "issued": "2026-10-02T06:09:00+00:00",
+        "title": "Doc 17 - Infringement - Car 6 - Changes to PU elements",
+        "url": "https://www.fia.com/system/files/decision-document/2026_bahrain_grand_prix_in_malaysia_-_infringement_-_car_6_-_changes_to_pu_elements.pdf"
+      },
+      {
+        "issued": "2026-10-02T04:53:00+00:00",
+        "title": "Doc 14 - New PU Elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_bahrain_grand_prix_in_malaysia_-_new_pu_elements_for_this_competition.pdf"
+      },
+      {
+        "issued": "2026-10-02T02:06:00+00:00",
+        "title": "Doc 12 - Car Presentation Submissions",
+        "url": "https://www.fia.com/system/files/decision-document/2026_bahrain_grand_prix_in_malaysia_-_car_presentation_submissions.pdf"
+      },
+      {
+        "issued": "2026-10-02T00:49:00+00:00",
+        "title": "Doc 9 - PU Elements used per Driver up to now",
+        "url": "https://www.fia.com/system/files/decision-document/2026_bahrain_grand_prix_in_malaysia_-_pu_elements_used_per_driver_up_to_now.pdf"
+      },
+      {
+        "issued": "2026-10-01T04:16:00+00:00",
+        "title": "Doc 4 - Power Unit Information",
+        "url": "https://www.fia.com/system/files/decision-document/2026_bahrain_grand_prix_in_malaysia_-_power_unit_information.pdf"
+      }
+    ]
+  },
+  {
+    "day": "2026-10-11",
+    "venue": "Marina Bay",
+    "start": "2026-10-11T12:00:00+00:00",
+    "seats": {
+      "NOR": [
+        "norris",
+        "mclaren"
+      ],
+      "VER": [
+        "max_verstappen",
+        "red_bull"
+      ],
+      "BOR": [
+        "bortoleto",
+        "audi"
+      ],
+      "HAD": [
+        "hadjar",
+        "red_bull"
+      ],
+      "GAS": [
+        "gasly",
+        "alpine"
+      ],
+      "PER": [
+        "perez",
+        "cadillac"
+      ],
+      "ANT": [
+        "antonelli",
+        "mercedes"
+      ],
+      "ALO": [
+        "alonso",
+        "aston_martin"
+      ],
+      "LEC": [
+        "leclerc",
+        "ferrari"
+      ],
+      "STR": [
+        "stroll",
+        "aston_martin"
+      ],
+      "ALB": [
+        "albon",
+        "williams"
+      ],
+      "HUL": [
+        "hulkenberg",
+        "audi"
+      ],
+      "LAW": [
+        "lawson",
+        "rb"
+      ],
+      "OCO": [
+        "ocon",
+        "haas"
+      ],
+      "LIN": [
+        "arvid_lindblad",
+        "rb"
+      ],
+      "COL": [
+        "colapinto",
+        "alpine"
+      ],
+      "HAM": [
+        "hamilton",
+        "ferrari"
+      ],
+      "SAI": [
+        "sainz",
+        "williams"
+      ],
+      "RUS": [
+        "russell",
+        "mercedes"
+      ],
+      "BOT": [
+        "bottas",
+        "cadillac"
+      ],
+      "PIA": [
+        "piastri",
+        "mclaren"
+      ],
+      "BEA": [
+        "bearman",
+        "haas"
+      ]
+    },
+    "practice": {
+      "NOR": [
+        92.547,
+        95.392
+      ],
+      "VER": [
+        93.006,
+        95.287
+      ],
+      "BOR": [
+        94.736,
+        96.079
+      ],
+      "HAD": [
+        93.723,
+        96.245
+      ],
+      "GAS": [
+        94.038,
+        96.812
+      ],
+      "PER": [
+        95.299,
+        97.662
+      ],
+      "ANT": [
+        93.525,
+        96.022
+      ],
+      "ALO": [
+        94.495,
+        95.879
+      ],
+      "LEC": [
+        92.472,
+        95.003
+      ],
+      "STR": [
+        95.268,
+        96.658
+      ],
+      "ALB": [
+        94.805,
+        97.791
+      ],
+      "HUL": [
+        94.884,
+        99.245
+      ],
+      "LAW": [
+        94.155,
+        95.433
+      ],
+      "OCO": [
+        94.481,
+        96.352
+      ],
+      "LIN": [
+        94.476,
+        96.208
+      ],
+      "COL": [
+        94.983,
+        97.746
+      ],
+      "HAM": [
+        92.773,
+        96.261
+      ],
+      "SAI": [
+        94.651,
+        97.226
+      ],
+      "RUS": [
+        92.274,
+        95.942
+      ],
+      "BOT": [
+        95.62,
+        98.251
+      ],
+      "PIA": [
+        92.838,
+        95.996
+      ],
+      "BEA": [
+        94.331,
+        97.56
+      ]
+    },
+    "practice_end": "2026-10-09T09:30:00+00:00",
+    "sprint": [
+      "VER",
+      "HAM",
+      "LEC",
+      "ANT",
+      "LAW",
+      "BEA",
+      "HUL",
+      "NOR",
+      "GAS",
+      "OCO",
+      "ALO",
+      "SAI",
+      "LIN",
+      "PIA",
+      "ALB",
+      "BOR",
+      "BOT",
+      "HAD",
+      "COL",
+      "RUS",
+      "PER",
+      "STR"
+    ],
+    "sprint_end": "2026-10-10T09:30:00+00:00",
+    "quali_start": "2026-10-10T13:00:00+00:00",
+    "quali_end": "2026-10-10T14:00:00+00:00",
+    "qualifying": [
+      "VER",
+      "LEC",
+      "HAM",
+      "ANT",
+      "NOR",
+      "RUS",
+      "PIA",
+      "GAS",
+      "LAW",
+      "LIN",
+      "HUL",
+      "BEA",
+      "OCO",
+      "SAI",
+      "BOR",
+      "COL",
+      "ALO",
+      "ALB",
+      "STR",
+      "PER",
+      "BOT",
+      "HAD"
+    ],
+    "grid": [
+      "VER",
+      "LEC",
+      "HAM",
+      "ANT",
+      "NOR",
+      "PIA",
+      "GAS",
+      "LAW",
+      "LIN",
+      "HUL",
+      "BEA",
+      "OCO",
+      "SAI",
+      "BOR",
+      "COL",
+      "ALB",
+      "PER",
+      "BOT",
+      "RUS"
+    ],
+    "published": "2026-10-11T11:01:00+00:00",
+    "url": "https://www.fia.com/system/files/decision-document/2026_singapore_grand_prix_-_final_starting_grid.pdf",
+    "sessions": [
+      11378,
+      11383,
+      11384
+    ],
+    "updates": [
+      {
+        "issued": "2026-10-11T10:52:00+00:00",
+        "title": "Doc 82 - Parts and Parameters been replaced and or changed during Race Parc Ferme",
+        "url": "https://www.fia.com/system/files/decision-document/2026_singapore_grand_prix_-_parts_and_parameters_been_replaced_and_or_changed_during_race_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-10-11T10:27:00+00:00",
+        "title": "Doc 81 - Infringement - Car 18 - Changes made during Parc Ferme",
+        "url": "https://www.fia.com/system/files/decision-document/2026_singapore_grand_prix_-_infringement_-_car_18_-_changes_made_during_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-10-11T10:25:00+00:00",
+        "title": "Doc 80 - Infringement - Car 14 - PU element and changes made during Parc Ferme",
+        "url": "https://www.fia.com/system/files/decision-document/2026_singapore_grand_prix_-_infringement_-_car_14_-_pu_element_and_changes_made_during_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-10-11T09:47:00+00:00",
+        "title": "Doc 79 - Infringement - Car 63 - Additional changes to PU elements",
+        "url": "https://www.fia.com/system/files/decision-document/2026_singapore_grand_prix_-_infringement_-_car_63_-_additional_changes_to_pu_elements.pdf"
+      },
+      {
+        "issued": "2026-10-11T09:04:00+00:00",
+        "title": "Doc 78 - Parc Ferme Issues",
+        "url": "https://www.fia.com/system/files/decision-document/2026_singapore_grand_prix_-_parc_ferme_issues_0.pdf"
+      },
+      {
+        "issued": "2026-10-10T18:55:00+00:00",
+        "title": "Doc 74 - Final Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_singapore_grand_prix_-_final_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-10-10T14:58:00+00:00",
+        "title": "Doc 65 - Provisional Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_singapore_grand_prix_-_provisional_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-10-10T13:38:00+00:00",
+        "title": "Doc 57 - New PU Elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_singapore_grand_prix_-_new_pu_elements_for_this_competition_0.pdf"
+      },
+      {
+        "issued": "2026-10-10T07:54:00+00:00",
+        "title": "Doc 38 - Parts and Parameters been replaced and or changed during Sprint Parc Ferme",
+        "url": "https://www.fia.com/system/files/decision-document/2026_singapore_grand_prix_-_parts_and_parameters_been_replaced_and_or_changed_during_sprint_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-10-10T07:49:00+00:00",
+        "title": "Doc 37 - Infringement - Car 55 - Changes made during Parc Ferme",
+        "url": "https://www.fia.com/system/files/decision-document/2026_singapore_grand_prix_-_infringement_-_car_55_-_changes_made_during_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-10-10T07:39:00+00:00",
+        "title": "Doc 36 - Parc Ferme Issues",
+        "url": "https://www.fia.com/system/files/decision-document/2026_singapore_grand_prix_-_parc_ferme_issues.pdf"
+      },
+      {
+        "issued": "2026-10-09T15:57:00+00:00",
+        "title": "Doc 32 - Final Sprint Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_singapore_grand_prix_-_final_sprint_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-10-09T13:57:00+00:00",
+        "title": "Doc 23 - Provisional Sprint Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_singapore_grand_prix_-_provisional_sprint_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-10-09T12:03:00+00:00",
+        "title": "Doc 20 - Infringement - Car 63 - Changes to PU elements",
+        "url": "https://www.fia.com/system/files/decision-document/2026_singapore_grand_prix_-_infringement_-_car_63_-_changes_to_pu_elements.pdf"
+      },
+      {
+        "issued": "2026-10-09T10:30:00+00:00",
+        "title": "Doc 19 - New PU Elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_singapore_grand_prix_-_new_pu_elements_for_this_competition.pdf"
+      },
+      {
+        "issued": "2026-10-09T08:08:00+00:00",
+        "title": "Doc 10 - PU Elements used per Driver up to now",
+        "url": "https://www.fia.com/system/files/decision-document/2026_singapore_grand_prix_-_pu_elements_used_per_driver_up_to_now.pdf"
+      },
+      {
+        "issued": "2026-10-09T08:08:00+00:00",
+        "title": "Doc 9 - Car Presentation Submissions",
+        "url": "https://www.fia.com/system/files/decision-document/2026_singapore_grand_prix_-_car_presentation_submissions.pdf"
+      },
+      {
+        "issued": "2026-10-08T03:03:00+00:00",
+        "title": "Doc 3 - Power Unit Information",
+        "url": "https://www.fia.com/system/files/decision-document/2026_singapore_grand_prix_-_power_unit_information.pdf"
+      }
+    ]
+  },
+  {
+    "day": "2026-10-25",
+    "venue": "Austin",
+    "start": "2026-10-25T20:00:00+00:00",
+    "seats": {
+      "NOR": [
+        "norris",
+        "mclaren"
+      ],
+      "VER": [
+        "max_verstappen",
+        "red_bull"
+      ],
+      "BOR": [
+        "bortoleto",
+        "audi"
+      ],
+      "HAD": [
+        "hadjar",
+        "red_bull"
+      ],
+      "GAS": [
+        "gasly",
+        "alpine"
+      ],
+      "PER": [
+        "perez",
+        "cadillac"
+      ],
+      "ANT": [
+        "antonelli",
+        "mercedes"
+      ],
+      "ALO": [
+        "alonso",
+        "aston_martin"
+      ],
+      "LEC": [
+        "leclerc",
+        "ferrari"
+      ],
+      "STR": [
+        "stroll",
+        "aston_martin"
+      ],
+      "ALB": [
+        "albon",
+        "williams"
+      ],
+      "HUL": [
+        "hulkenberg",
+        "audi"
+      ],
+      "LAW": [
+        "lawson",
+        "rb"
+      ],
+      "OCO": [
+        "ocon",
+        "haas"
+      ],
+      "LIN": [
+        "arvid_lindblad",
+        "rb"
+      ],
+      "COL": [
+        "colapinto",
+        "alpine"
+      ],
+      "HAM": [
+        "hamilton",
+        "ferrari"
+      ],
+      "SAI": [
+        "sainz",
+        "williams"
+      ],
+      "RUS": [
+        "russell",
+        "mercedes"
+      ],
+      "BOT": [
+        "bottas",
+        "cadillac"
+      ],
+      "PIA": [
+        "piastri",
+        "mclaren"
+      ],
+      "BEA": [
+        "bearman",
+        "haas"
+      ]
+    },
+    "practice": {
+      "NOR": [
+        95.244,
+        95.706
+      ],
+      "VER": [
+        95.061,
+        95.571
+      ],
+      "BOR": [
+        96.176,
+        99.947
+      ],
+      "HAD": [
+        95.93,
+        96.1
+      ],
+      "GAS": [
+        95.904,
+        100.676
+      ],
+      "PER": [
+        97.884,
+        102.481
+      ],
+      "ANT": [
+        95.015,
+        95.325
+      ],
+      "ALO": [
+        96.455,
+        97.254
+      ],
+      "LEC": [
+        94.81,
+        95.215
+      ],
+      "STR": [
+        97.131,
+        97.745
+      ],
+      "ALB": [
+        97.668,
+        100.675
+      ],
+      "HUL": [
+        95.591,
+        97.092
+      ],
+      "LAW": [
+        95.931,
+        96.42
+      ],
+      "OCO": [
+        96.742,
+        97.512
+      ],
+      "LIN": [
+        96.081,
+        97.049
+      ],
+      "COL": [
+        96.251,
+        100.889
+      ],
+      "HAM": [
+        94.893,
+        95.416
+      ],
+      "SAI": [
+        97.325,
+        100.224
+      ],
+      "RUS": [
+        95.381,
+        95.83
+      ],
+      "BOT": [
+        98.765,
+        99.059
+      ],
+      "PIA": [
+        95.531,
+        96.016
+      ],
+      "BEA": [
+        96.235,
+        96.518
+      ]
+    },
+    "practice_end": "2026-10-24T18:30:00+00:00",
+    "sprint": [],
+    "sprint_end": null,
+    "quali_start": "2026-10-24T21:00:00+00:00",
+    "quali_end": "2026-10-24T22:00:00+00:00",
+    "qualifying": [
+      "ANT",
+      "VER",
+      "HAD",
+      "LEC",
+      "HAM",
+      "RUS",
+      "PIA",
+      "NOR",
+      "LIN",
+      "LAW",
+      "GAS",
+      "HUL",
+      "BOR",
+      "COL",
+      "ALO",
+      "BEA",
+      "OCO",
+      "STR",
+      "SAI",
+      "ALB",
+      "PER",
+      "BOT"
+    ],
+    "grid": [
+      "ANT",
+      "VER",
+      "HAD",
+      "LEC",
+      "HAM",
+      "RUS",
+      "PIA",
+      "NOR",
+      "LAW",
+      "GAS",
+      "HUL",
+      "ALO",
+      "BEA",
+      "LIN",
+      "OCO",
+      "SAI",
+      "ALB",
+      "PER",
+      "BOT",
+      "COL",
+      "BOR"
+    ],
+    "published": "2026-10-25T19:00:00+00:00",
+    "url": "https://www.fia.com/system/files/decision-document/2026_united_states_grand_prix_-_final_starting_grid.pdf",
+    "sessions": [
+      11391,
+      11392
+    ],
+    "updates": [
+      {
+        "issued": "2026-10-25T18:51:00+00:00",
+        "title": "Doc 49 - Parts and Parameters been replaced and or changed during Parc Ferme",
+        "url": "https://www.fia.com/system/files/decision-document/2026_united_states_grand_prix_-_parts_and_parameters_been_replaced_and_or_changed_during_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-10-25T17:48:00+00:00",
+        "title": "Doc 48 - Infringement - Car 18 - Changes made during Parc Ferme",
+        "url": "https://www.fia.com/system/files/decision-document/2026_united_states_grand_prix_-_infringement_-_car_18_-_changes_made_during_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-10-25T16:26:00+00:00",
+        "title": "Doc 47 - Parc Ferme Issues",
+        "url": "https://www.fia.com/system/files/decision-document/2026_united_states_grand_prix_-_parc_ferme_issues.pdf"
+      },
+      {
+        "issued": "2026-10-25T00:20:00+00:00",
+        "title": "Doc 43 - Final Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_united_states_grand_prix_-_final_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-10-24T22:15:00+00:00",
+        "title": "Doc 39 - Provisional Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_united_states_grand_prix_-_provisional_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-10-24T20:34:00+00:00",
+        "title": "Doc 35 - Infringement - Car 5 - Additional changes to PU elements",
+        "url": "https://www.fia.com/system/files/decision-document/2026_united_states_grand_prix_-_infringement_-_car_5_-_additional_changes_to_pu_elements.pdf"
+      },
+      {
+        "issued": "2026-10-25T13:35:00+00:00",
+        "title": "Doc 28 - New PU Elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_united_states_grand_prix_-_new_pu_elements_for_this_competition_0.pdf"
+      },
+      {
+        "issued": "2026-10-23T18:52:00+00:00",
+        "title": "Doc 15 - Infringement - Car 5 - PU Elements",
+        "url": "https://www.fia.com/system/files/decision-document/2026_united_states_grand_prix_-_infringement_-_car_5_-_pu_elements.pdf"
+      },
+      {
+        "issued": "2026-10-23T17:38:00+00:00",
+        "title": "Doc 13 - New PU Elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_united_states_grand_prix_-_new_pu_elements_for_this_competition.pdf"
+      },
+      {
+        "issued": "2026-10-23T15:00:00+00:00",
+        "title": "Doc 11 - Car Presentation Submissions",
+        "url": "https://www.fia.com/system/files/decision-document/2026_united_states_grand_prix_-_car_presentation_submissions.pdf"
+      },
+      {
+        "issued": "2026-10-23T14:24:00+00:00",
+        "title": "Doc 9 - PU Elements used per Driver up to now",
+        "url": "https://www.fia.com/system/files/decision-document/2026_united_states_grand_prix_-_pu_elements_used_per_driver_up_to_now.pdf"
+      },
+      {
+        "issued": "2026-10-22T22:22:00+00:00",
+        "title": "Doc 8 - Power Unit Information",
+        "url": "https://www.fia.com/system/files/decision-document/2026_united_states_grand_prix_-_power_unit_information.pdf"
+      }
+    ]
+  },
+  {
+    "day": "2026-11-01",
+    "venue": "Mexico City",
+    "start": "2026-11-01T20:00:00+00:00",
+    "seats": {
+      "NOR": [
+        "norris",
+        "mclaren"
+      ],
+      "VER": [
+        "max_verstappen",
+        "red_bull"
+      ],
+      "BOR": [
+        "bortoleto",
+        "audi"
+      ],
+      "HAD": [
+        "hadjar",
+        "red_bull"
+      ],
+      "GAS": [
+        "gasly",
+        "alpine"
+      ],
+      "PER": [
+        "perez",
+        "cadillac"
+      ],
+      "ANT": [
+        "antonelli",
+        "mercedes"
+      ],
+      "ALO": [
+        "alonso",
+        "aston_martin"
+      ],
+      "LEC": [
+        "leclerc",
+        "ferrari"
+      ],
+      "STR": [
+        "stroll",
+        "aston_martin"
+      ],
+      "ALB": [
+        "albon",
+        "williams"
+      ],
+      "HUL": [
+        "hulkenberg",
+        "audi"
+      ],
+      "LIN": [
+        "arvid_lindblad",
+        "rb"
+      ],
+      "COL": [
+        "colapinto",
+        "alpine"
+      ],
+      "HAM": [
+        "hamilton",
+        "ferrari"
+      ],
+      "HIR": [
+        "ryo_hirakawa",
+        "haas"
+      ],
+      "SAI": [
+        "sainz",
+        "williams"
+      ],
+      "RUS": [
+        "russell",
+        "mercedes"
+      ],
+      "BOT": [
+        "bottas",
+        "cadillac"
+      ],
+      "PIA": [
+        "piastri",
+        "mclaren"
+      ],
+      "BEA": [
+        "bearman",
+        "haas"
+      ],
+      "LAW": [
+        "lawson",
+        "rb"
+      ]
+    },
+    "practice": {
+      "NOR": [
+        77.6,
+        78.194
+      ],
+      "VER": [
+        77.951,
+        78.683
+      ],
+      "BOR": [
+        93.242,
+        93.242
+      ],
+      "HAD": [
+        78.109,
+        78.506
+      ],
+      "GAS": [
+        78.674,
+        81.332
+      ],
+      "ANT": [
+        77.601,
+        78.706
+      ],
+      "ALO": [
+        78.85,
+        79.44
+      ],
+      "LEC": [
+        77.717,
+        78.151
+      ],
+      "STR": [
+        79.376,
+        80.025
+      ],
+      "ALB": [
+        79.301,
+        80.09
+      ],
+      "HUL": [
+        78.56,
+        81.251
+      ],
+      "LIN": [
+        78.137,
+        80.6
+      ],
+      "COL": [
+        78.652,
+        79.378
+      ],
+      "HAM": [
+        78.069,
+        78.215
+      ],
+      "HIR": [
+        79.504,
+        79.655
+      ],
+      "SAI": [
+        79.214,
+        80.124
+      ],
+      "RUS": [
+        78.107,
+        79.45
+      ],
+      "BOT": [
+        80.342,
+        83.257
+      ],
+      "PIA": [
+        77.795,
+        78.314
+      ],
+      "BEA": [
+        78.927,
+        79.16
+      ],
+      "LAW": [
+        78.113,
+        80.75
+      ]
+    },
+    "practice_end": "2026-10-31T18:30:00+00:00",
+    "sprint": [],
+    "sprint_end": null,
+    "quali_start": "2026-10-31T21:00:00+00:00",
+    "quali_end": "2026-10-31T22:00:00+00:00",
+    "qualifying": [
+      "HAM",
+      "RUS",
+      "LEC",
+      "VER",
+      "ANT",
+      "NOR",
+      "HAD",
+      "LIN",
+      "GAS",
+      "HUL",
+      "COL",
+      "PIA",
+      "BOR",
+      "BEA",
+      "SAI",
+      "ALB",
+      "ALO",
+      "HIR",
+      "STR",
+      "PER",
+      "BOT",
+      "LAW"
+    ],
+    "grid": [
+      "HAM",
+      "RUS",
+      "LEC",
+      "ANT",
+      "VER",
+      "NOR",
+      "HAD",
+      "LIN",
+      "GAS",
+      "HUL",
+      "COL",
+      "PIA",
+      "BOR",
+      "BEA",
+      "SAI",
+      "ALB",
+      "ALO",
+      "HIR",
+      "STR",
+      "PER",
+      "BOT"
+    ],
+    "published": "2026-11-01T19:00:00+00:00",
+    "url": "https://www.fia.com/system/files/decision-document/2026_mexico_city_grand_prix_-_final_starting_grid.pdf",
+    "sessions": [
+      11399,
+      11400
+    ],
+    "updates": [
+      {
+        "issued": "2026-11-01T18:51:00+00:00",
+        "title": "Doc 66 - Parts and Parameters been replaced and or changed during Parc Ferme",
+        "url": "https://www.fia.com/system/files/decision-document/2026_mexico_city_grand_prix_-_parts_and_parameters_been_replaced_and_or_changed_during_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-11-01T18:22:00+00:00",
+        "title": "Doc 65 - Infringement - Car 30 - Changes made during Parc Ferme",
+        "url": "https://www.fia.com/system/files/decision-document/2026_mexico_city_grand_prix_-_infringement_-_car_30_-_changes_made_during_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-11-01T17:23:00+00:00",
+        "title": "Doc 64 - Parc Ferme Issues",
+        "url": "https://www.fia.com/system/files/decision-document/2026_mexico_city_grand_prix_-_parc_ferme_issues.pdf"
+      },
+      {
+        "issued": "2026-11-01T01:10:00+00:00",
+        "title": "Doc 59 - Final Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_mexico_city_grand_prix_-_final_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-10-31T22:21:00+00:00",
+        "title": "Doc 46 - Provisional Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_mexico_city_grand_prix_-_provisional_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-10-31T02:50:00+00:00",
+        "title": "Doc 32 - Infringement - Car 5 - Covering components",
+        "url": "https://www.fia.com/system/files/decision-document/2026_mexico_city_grand_prix_-_infringement_-_car_5_-_covering_components.pdf"
+      },
+      {
+        "issued": "2026-10-31T01:07:00+00:00",
+        "title": "Doc 30 - Summons - Audi - Car 5 Covering of components",
+        "url": "https://www.fia.com/system/files/decision-document/2026_mexico_city_grand_prix_-_summons_-_audi_-_car_5_covering_of_components.pdf"
+      },
+      {
+        "issued": "2026-10-31T00:04:00+00:00",
+        "title": "Doc 29 - Covering  of Components on Car 05 during FP2",
+        "url": "https://www.fia.com/system/files/decision-document/2026_mexico_city_grand_prix_-_covering_of_components_on_car_05_during_fp2.pdf"
+      },
+      {
+        "issued": "2026-10-30T19:52:00+00:00",
+        "title": "Doc 17 - Infringement - Car 77 - PU elements",
+        "url": "https://www.fia.com/system/files/decision-document/2026_mexico_city_grand_prix_-_infringement_-_car_77_-_pu_elements.pdf"
+      },
+      {
+        "issued": "2026-10-30T19:09:00+00:00",
+        "title": "Doc 14 - New PU Elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_mexico_city_grand_prix_-_new_pu_elements_for_this_competition.pdf"
+      },
+      {
+        "issued": "2026-10-30T16:00:00+00:00",
+        "title": "Doc 12 - Car Presentation Submissions",
+        "url": "https://www.fia.com/system/files/decision-document/2026_mexico_city_grand_prix_-_car_presentation_submissions.pdf"
+      },
+      {
+        "issued": "2026-10-30T14:37:00+00:00",
+        "title": "Doc 9 - PU Elements used per Driver up to now",
+        "url": "https://www.fia.com/system/files/decision-document/2026_mexico_city_grand_prix_-_pu_elements_used_per_driver_up_to_now.pdf"
+      },
+      {
+        "issued": "2026-10-29T21:46:00+00:00",
+        "title": "Doc 6 - Power Unit Information",
+        "url": "https://www.fia.com/system/files/decision-document/2026_mexico_city_grand_prix_-_power_unit_information.pdf"
+      }
+    ]
+  },
+  {
+    "day": "2026-11-08",
+    "venue": "S\u00e3o Paulo",
+    "start": "2026-11-08T17:00:00+00:00",
+    "seats": {
+      "NOR": [
+        "norris",
+        "mclaren"
+      ],
+      "VER": [
+        "max_verstappen",
+        "red_bull"
+      ],
+      "BOR": [
+        "bortoleto",
+        "audi"
+      ],
+      "HAD": [
+        "hadjar",
+        "red_bull"
+      ],
+      "GAS": [
+        "gasly",
+        "alpine"
+      ],
+      "PER": [
+        "perez",
+        "cadillac"
+      ],
+      "ANT": [
+        "antonelli",
+        "mercedes"
+      ],
+      "ALO": [
+        "alonso",
+        "aston_martin"
+      ],
+      "LEC": [
+        "leclerc",
+        "ferrari"
+      ],
+      "STR": [
+        "stroll",
+        "aston_martin"
+      ],
+      "ALB": [
+        "albon",
+        "williams"
+      ],
+      "HUL": [
+        "hulkenberg",
+        "audi"
+      ],
+      "LAW": [
+        "lawson",
+        "rb"
+      ],
+      "LIN": [
+        "arvid_lindblad",
+        "rb"
+      ],
+      "COL": [
+        "colapinto",
+        "alpine"
+      ],
+      "HAM": [
+        "hamilton",
+        "ferrari"
+      ],
+      "CAM": [
+        "rafael_camara",
+        "haas"
+      ],
+      "SAI": [
+        "sainz",
+        "williams"
+      ],
+      "RUS": [
+        "russell",
+        "mercedes"
+      ],
+      "BOT": [
+        "bottas",
+        "cadillac"
+      ],
+      "PIA": [
+        "piastri",
+        "mclaren"
+      ],
+      "BEA": [
+        "bearman",
+        "haas"
+      ]
+    },
+    "practice": {
+      "NOR": [
+        71.753,
+        72.891
+      ],
+      "VER": [
+        71.622,
+        72.299
+      ],
+      "BOR": [
+        72.644,
+        73.695
+      ],
+      "HAD": [
+        72.213,
+        72.906
+      ],
+      "GAS": [
+        72.644,
+        73.925
+      ],
+      "PER": [
+        73.573,
+        75.669
+      ],
+      "ANT": [
+        71.647,
+        72.209
+      ],
+      "ALO": [
+        73.171,
+        74.131
+      ],
+      "LEC": [
+        71.896,
+        72.526
+      ],
+      "STR": [
+        74.766,
+        74.957
+      ],
+      "ALB": [
+        73.147,
+        74.291
+      ],
+      "HUL": [
+        72.865,
+        74.933
+      ],
+      "LAW": [
+        72.171,
+        72.544
+      ],
+      "LIN": [
+        72.06,
+        73.281
+      ],
+      "COL": [
+        72.925,
+        74.38
+      ],
+      "HAM": [
+        72.833,
+        72.833
+      ],
+      "CAM": [
+        72.981,
+        74.102
+      ],
+      "SAI": [
+        73.303,
+        75.261
+      ],
+      "RUS": [
+        71.806,
+        72.809
+      ],
+      "BOT": [
+        73.722,
+        74.627
+      ],
+      "PIA": [
+        71.935,
+        72.72
+      ],
+      "BEA": [
+        73.109,
+        74.078
+      ]
+    },
+    "practice_end": "2026-11-07T15:30:00+00:00",
+    "sprint": [],
+    "sprint_end": null,
+    "quali_start": "2026-11-07T18:00:00+00:00",
+    "quali_end": "2026-11-07T19:00:00+00:00",
+    "qualifying": [
+      "NOR",
+      "RUS",
+      "ANT",
+      "LEC",
+      "LAW",
+      "HUL",
+      "HAD",
+      "BEA",
+      "ALO",
+      "ALB",
+      "HAM",
+      "PIA",
+      "CAM",
+      "LIN",
+      "SAI",
+      "VER",
+      "COL",
+      "GAS",
+      "STR",
+      "BOT",
+      "PER",
+      "BOR"
+    ],
+    "grid": [
+      "NOR",
+      "ANT",
+      "LAW",
+      "HUL",
+      "HAD",
+      "BEA",
+      "RUS",
+      "ALO",
+      "ALB",
+      "PIA",
+      "CAM",
+      "SAI",
+      "COL",
+      "LEC",
+      "GAS",
+      "STR",
+      "BOT",
+      "LIN",
+      "BOR",
+      "HAM",
+      "VER",
+      "PER"
+    ],
+    "published": "2026-11-08T16:00:00+00:00",
+    "url": "https://www.fia.com/system/files/decision-document/2026_sao_paulo_grand_prix_-_final_starting_grid.pdf",
+    "sessions": [
+      11407,
+      11408
+    ],
+    "updates": [
+      {
+        "issued": "2026-11-08T15:51:00+00:00",
+        "title": "Doc 58 - Parts and Parameters been replaced and or changed during Parc Ferme",
+        "url": "https://www.fia.com/system/files/decision-document/2026_sao_paulo_grand_prix_-_parts_and_parameters_been_replaced_and_or_changed_during_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-11-08T15:20:00+00:00",
+        "title": "Doc 57 - Infringement - Car 5 - Changes to PU elements",
+        "url": "https://www.fia.com/system/files/decision-document/2026_sao_paulo_grand_prix_-_infringement_-_car_5_-_changes_to_pu_elements.pdf"
+      },
+      {
+        "issued": "2026-11-08T15:16:00+00:00",
+        "title": "Doc 56 - Infringement - Car 41 - Changes to PU elements",
+        "url": "https://www.fia.com/system/files/decision-document/2026_sao_paulo_grand_prix_-_infringement_-_car_41_-_changes_to_pu_elements.pdf"
+      },
+      {
+        "issued": "2026-11-08T14:37:00+00:00",
+        "title": "Doc 55 - New PU Elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_sao_paulo_grand_prix_-_new_pu_elements_for_this_competition_2.pdf"
+      },
+      {
+        "issued": "2026-11-07T22:56:00+00:00",
+        "title": "Doc 50 - Final Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_sao_paulo_grand_prix_-_final_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-11-07T20:50:00+00:00",
+        "title": "Doc 45 - Provisional Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_sao_paulo_grand_prix_-_provisional_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-11-07T20:08:00+00:00",
+        "title": "Doc 43 - Infringement - Car 44 - Additional changes to PU elements",
+        "url": "https://www.fia.com/system/files/decision-document/2026_sao_paulo_grand_prix_-_infringement_-_car_44_-_additional_changes_to_pu_elements.pdf"
+      },
+      {
+        "issued": "2026-11-07T19:30:00+00:00",
+        "title": "Doc 42 - New PU Elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_sao_paulo_grand_prix_-_new_pu_elements_for_this_competition_1.pdf"
+      },
+      {
+        "issued": "2026-11-07T16:31:00+00:00",
+        "title": "Doc 39 - Infringement - Car 11 - Changes to PU elements",
+        "url": "https://www.fia.com/system/files/decision-document/2026_sao_paulo_grand_prix_-_infringement_-_car_11_-_changes_to_pu_elements.pdf"
+      },
+      {
+        "issued": "2026-11-07T15:56:00+00:00",
+        "title": "Doc 33 - Infringement - Car 3 - Changes to PU elements",
+        "url": "https://www.fia.com/system/files/decision-document/2026_sao_paulo_grand_prix_-_infringement_-_car_3_-_changes_to_pu_elements.pdf"
+      },
+      {
+        "issued": "2026-11-07T14:43:00+00:00",
+        "title": "Doc 30 - New PU Elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_sao_paulo_grand_prix_-_new_pu_elements_for_this_competition_0.pdf"
+      },
+      {
+        "issued": "2026-11-07T13:04:00+00:00",
+        "title": "Doc 28 - Power Unit Information V2",
+        "url": "https://www.fia.com/system/files/decision-document/2026_sao_paulo_grand_prix_-_power_unit_information_v2.pdf"
+      },
+      {
+        "issued": "2026-11-06T15:33:00+00:00",
+        "title": "Doc 14 - New PU Elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_sao_paulo_grand_prix_-_new_pu_elements_for_this_competition.pdf"
+      },
+      {
+        "issued": "2026-11-06T14:32:00+00:00",
+        "title": "Doc 12 - Car Presentation Submissions",
+        "url": "https://www.fia.com/system/files/decision-document/2026_sao_paulo_grand_prix_-_car_presentation_submissions.pdf"
+      },
+      {
+        "issued": "2026-11-06T14:23:00+00:00",
+        "title": "Doc 8 - PU Elements used per Driver up to now",
+        "url": "https://www.fia.com/system/files/decision-document/2026_sao_paulo_grand_prix_-_pu_elements_used_per_driver_up_to_now.pdf"
+      },
+      {
+        "issued": "2026-11-05T19:23:00+00:00",
+        "title": "Doc 3 - Power Unit Information",
+        "url": "https://www.fia.com/system/files/decision-document/2026_sao_paulo_grand_prix_-_power_unit_information.pdf"
+      }
+    ]
+  },
+  {
+    "day": "2026-11-22",
+    "venue": "Las Vegas",
+    "start": "2026-11-22T04:00:00+00:00",
+    "seats": {
+      "NOR": [
+        "norris",
+        "mclaren"
+      ],
+      "VER": [
+        "max_verstappen",
+        "red_bull"
+      ],
+      "BOR": [
+        "bortoleto",
+        "audi"
+      ],
+      "HAD": [
+        "hadjar",
+        "red_bull"
+      ],
+      "GAS": [
+        "gasly",
+        "alpine"
+      ],
+      "PER": [
+        "perez",
+        "cadillac"
+      ],
+      "ANT": [
+        "antonelli",
+        "mercedes"
+      ],
+      "ALO": [
+        "alonso",
+        "aston_martin"
+      ],
+      "LEC": [
+        "leclerc",
+        "ferrari"
+      ],
+      "STR": [
+        "stroll",
+        "aston_martin"
+      ],
+      "ALB": [
+        "albon",
+        "williams"
+      ],
+      "HUL": [
+        "hulkenberg",
+        "audi"
+      ],
+      "LAW": [
+        "lawson",
+        "rb"
+      ],
+      "LIN": [
+        "arvid_lindblad",
+        "rb"
+      ],
+      "COL": [
+        "colapinto",
+        "alpine"
+      ],
+      "HAM": [
+        "hamilton",
+        "ferrari"
+      ],
+      "CAM": [
+        "rafael_camara",
+        "haas"
+      ],
+      "SAI": [
+        "sainz",
+        "williams"
+      ],
+      "RUS": [
+        "russell",
+        "mercedes"
+      ],
+      "BOT": [
+        "bottas",
+        "cadillac"
+      ],
+      "PIA": [
+        "piastri",
+        "mclaren"
+      ],
+      "BEA": [
+        "bearman",
+        "haas"
+      ]
+    },
+    "practice": {
+      "NOR": [
+        95.015,
+        97.026
+      ],
+      "VER": [
+        95.35,
+        97.596
+      ],
+      "BOR": [
+        96.747,
+        99.156
+      ],
+      "HAD": [
+        95.493,
+        98.601
+      ],
+      "GAS": [
+        95.443,
+        97.477
+      ],
+      "PER": [
+        97.132,
+        101.469
+      ],
+      "ANT": [
+        94.952,
+        97.876
+      ],
+      "ALO": [
+        97.249,
+        99.355
+      ],
+      "LEC": [
+        95.191,
+        99.106
+      ],
+      "STR": [
+        97.681,
+        99.156
+      ],
+      "ALB": [
+        96.446,
+        98.434
+      ],
+      "HUL": [
+        96.029,
+        98.35
+      ],
+      "LAW": [
+        95.402,
+        98.036
+      ],
+      "LIN": [
+        95.45,
+        98.087
+      ],
+      "COL": [
+        95.198,
+        98.263
+      ],
+      "HAM": [
+        95.434,
+        98.874
+      ],
+      "CAM": [
+        97.012,
+        99.614
+      ],
+      "SAI": [
+        95.986,
+        98.031
+      ],
+      "RUS": [
+        94.041,
+        97.638
+      ],
+      "BOT": [
+        97.696,
+        101.477
+      ],
+      "PIA": [
+        95.804,
+        97.646
+      ],
+      "BEA": [
+        96.938,
+        100.093
+      ]
+    },
+    "practice_end": "2026-11-21T01:30:00+00:00",
+    "sprint": [],
+    "sprint_end": null,
+    "quali_start": "2026-11-21T04:00:00+00:00",
+    "quali_end": "2026-11-21T05:00:00+00:00",
+    "qualifying": [
+      "ANT",
+      "VER",
+      "RUS",
+      "NOR",
+      "HAD",
+      "LIN",
+      "PIA",
+      "LAW",
+      "GAS",
+      "COL",
+      "LEC",
+      "HAM",
+      "HUL",
+      "SAI",
+      "BOR",
+      "ALB",
+      "CAM",
+      "PER",
+      "ALO",
+      "STR",
+      "BOT",
+      "BEA"
+    ],
+    "grid": [
+      "VER",
+      "RUS",
+      "NOR",
+      "HAD",
+      "LIN",
+      "ANT",
+      "LAW",
+      "GAS",
+      "COL",
+      "LEC",
+      "HAM",
+      "HUL",
+      "BOR",
+      "ALB",
+      "CAM",
+      "PER",
+      "PIA",
+      "ALO",
+      "BOT",
+      "SAI",
+      "STR",
+      "BEA"
+    ],
+    "published": "2026-11-22T03:00:00+00:00",
+    "url": "https://www.fia.com/system/files/decision-document/2026_las_vegas_grand_prix_-_final_starting_grid.pdf",
+    "sessions": [
+      11415,
+      11416
+    ],
+    "updates": [
+      {
+        "issued": "2026-11-22T02:52:00+00:00",
+        "title": "Doc 52 - Parts and Parameters been replaced and or changed during Parc Ferme",
+        "url": "https://www.fia.com/system/files/decision-document/2026_las_vegas_grand_prix_-_parts_and_parameters_been_replaced_and_or_changed_during_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-11-21T07:40:00+00:00",
+        "title": "Doc 48 - Final Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_las_vegas_grand_prix_-_final_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-11-21T05:20:00+00:00",
+        "title": "Doc 40 - Provisional Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_las_vegas_grand_prix_-_provisional_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-11-20T05:46:00+00:00",
+        "title": "Doc 20 - Infringement - Car 87 - Changes to PU elements",
+        "url": "https://www.fia.com/system/files/decision-document/2026_las_vegas_grand_prix_-_infringement_-_car_87_-_changes_to_pu_elements.pdf"
+      },
+      {
+        "issued": "2026-11-20T05:33:00+00:00",
+        "title": "Doc 19 - Infringement - Car 18 - Changes to PU elements",
+        "url": "https://www.fia.com/system/files/decision-document/2026_las_vegas_grand_prix_-_infringement_-_car_18_-_changes_to_pu_elements.pdf"
+      },
+      {
+        "issued": "2026-11-20T04:13:00+00:00",
+        "title": "Doc 14 - New PU Elements for this Competition",
+        "url": "https://www.fia.com/system/files/decision-document/2026_las_vegas_grand_prix_-_new_pu_elements_for_this_competition.pdf"
+      },
+      {
+        "issued": "2026-11-19T22:00:00+00:00",
+        "title": "Doc 9 - Car Presentation Submissions",
+        "url": "https://www.fia.com/system/files/decision-document/2026_las_vegas_grand_prix_-_car_presentation_submissions.pdf"
+      },
+      {
+        "issued": "2026-11-19T21:56:00+00:00",
+        "title": "Doc 7 - PU Elements used per Driver up to now",
+        "url": "https://www.fia.com/system/files/decision-document/2026_las_vegas_grand_prix_-_pu_elements_used_per_driver_up_to_now.pdf"
+      },
+      {
+        "issued": "2026-11-17T23:42:00+00:00",
+        "title": "Doc 3 - Power Unit Information",
+        "url": "https://www.fia.com/system/files/decision-document/2026_las_vegas_grand_prix_-_power_unit_information.pdf"
+      }
+    ]
+  },
+  {
+    "day": "2026-11-29",
+    "venue": "Lusail",
+    "start": "2026-11-29T16:00:00+00:00",
+    "seats": {
+      "NOR": [
+        "norris",
+        "mclaren"
+      ],
+      "VER": [
+        "max_verstappen",
+        "red_bull"
+      ],
+      "BOR": [
+        "bortoleto",
+        "audi"
+      ],
+      "HAD": [
+        "hadjar",
+        "red_bull"
+      ],
+      "GAS": [
+        "gasly",
+        "alpine"
+      ],
+      "PER": [
+        "perez",
+        "cadillac"
+      ],
+      "ANT": [
+        "antonelli",
+        "mercedes"
+      ],
+      "ALO": [
+        "alonso",
+        "aston_martin"
+      ],
+      "LEC": [
+        "leclerc",
+        "ferrari"
+      ],
+      "STR": [
+        "stroll",
+        "aston_martin"
+      ],
+      "ALB": [
+        "albon",
+        "williams"
+      ],
+      "HUL": [
+        "hulkenberg",
+        "audi"
+      ],
+      "LAW": [
+        "lawson",
+        "rb"
+      ],
+      "LIN": [
+        "arvid_lindblad",
+        "rb"
+      ],
+      "COL": [
+        "colapinto",
+        "alpine"
+      ],
+      "HAM": [
+        "hamilton",
+        "ferrari"
+      ],
+      "CAM": [
+        "rafael_camara",
+        "haas"
+      ],
+      "SAI": [
+        "sainz",
+        "williams"
+      ],
+      "RUS": [
+        "russell",
+        "mercedes"
+      ],
+      "BOT": [
+        "bottas",
+        "cadillac"
+      ],
+      "PIA": [
+        "piastri",
+        "mclaren"
+      ],
+      "BEA": [
+        "bearman",
+        "haas"
+      ]
+    },
+    "practice": {
+      "NOR": [
+        83.268,
+        83.689
+      ],
+      "VER": [
+        82.91,
+        83.632
+      ],
+      "BOR": [
+        83.58,
+        84.231
+      ],
+      "HAD": [
+        83.087,
+        83.708
+      ],
+      "GAS": [
+        84.381,
+        86.332
+      ],
+      "PER": [
+        86.906,
+        87.186
+      ],
+      "ANT": [
+        82.4,
+        83.0
+      ],
+      "ALO": [
+        85.096,
+        85.67
+      ],
+      "LEC": [
+        83.208,
+        83.929
+      ],
+      "STR": [
+        85.765,
+        86.517
+      ],
+      "ALB": [
+        85.321,
+        85.858
+      ],
+      "HUL": [
+        84.197,
+        85.116
+      ],
+      "LAW": [
+        84.059,
+        84.746
+      ],
+      "LIN": [
+        83.651,
+        84.48
+      ],
+      "COL": [
+        84.638,
+        85.478
+      ],
+      "HAM": [
+        83.776,
+        84.147
+      ],
+      "CAM": [
+        84.63,
+        85.275
+      ],
+      "SAI": [
+        85.177,
+        87.279
+      ],
+      "RUS": [
+        82.649,
+        82.694
+      ],
+      "BOT": [
+        86.257,
+        87.03
+      ],
+      "PIA": [
+        83.289,
+        83.587
+      ],
+      "BEA": [
+        84.343,
+        84.564
+      ]
+    },
+    "practice_end": "2026-11-28T15:30:00+00:00",
+    "sprint": [],
+    "sprint_end": null,
+    "quali_start": "2026-11-28T18:00:00+00:00",
+    "quali_end": "2026-11-28T19:00:00+00:00",
+    "qualifying": [
+      "RUS",
+      "ANT",
+      "NOR",
+      "PIA",
+      "HAD",
+      "VER",
+      "LEC",
+      "LIN",
+      "HAM",
+      "LAW",
+      "BEA",
+      "GAS",
+      "BOR",
+      "COL",
+      "CAM",
+      "HUL",
+      "SAI",
+      "ALB",
+      "ALO",
+      "STR",
+      "BOT",
+      "PER"
+    ],
+    "grid": [
+      "RUS",
+      "ANT",
+      "NOR",
+      "PIA",
+      "HAD",
+      "VER",
+      "LEC",
+      "LIN",
+      "HAM",
+      "LAW",
+      "BEA",
+      "GAS",
+      "BOR",
+      "COL",
+      "HUL",
+      "SAI",
+      "ALB",
+      "CAM",
+      "ALO",
+      "STR",
+      "BOT",
+      "PER"
+    ],
+    "published": "2026-11-29T15:00:00+00:00",
+    "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_final_starting_grid.pdf",
+    "sessions": [
+      11423,
+      11424
+    ],
+    "updates": [
+      {
+        "issued": "2026-11-29T13:54:00+00:00",
+        "title": "Doc 43 - Parts and Parameters been replaced and or changed during Parc Ferme",
+        "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_parts_and_parameters_been_replaced_and_or_changed_during_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-11-28T20:31:00+00:00",
+        "title": "Doc 38 - Final Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_final_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-11-28T19:16:00+00:00",
+        "title": "Doc 33 - Provisional Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_provisional_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-11-28T16:05:00+00:00",
+        "title": "Doc 30 - Power Unit Information V2",
+        "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_power_unit_information_v2.pdf"
+      },
+      {
+        "issued": "2026-11-27T11:00:00+00:00",
+        "title": "Doc 12 - Car Presentation Submissions",
+        "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_car_presentation_submissions.pdf"
+      },
+      {
+        "issued": "2026-11-27T09:37:00+00:00",
+        "title": "Doc 8 - PU Elements used per Driver up to now",
+        "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_pu_elements_used_per_driver_up_to_now.pdf"
+      },
+      {
+        "issued": "2026-11-25T14:05:00+00:00",
+        "title": "Doc 3 - Power Unit Information",
+        "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_power_unit_information.pdf"
+      }
+    ]
+  },
+  {
+    "day": "2026-12-06",
+    "venue": "Yas Marina",
+    "start": "2026-12-06T13:00:00+00:00",
+    "seats": {
+      "NOR": [
+        "norris",
+        "mclaren"
+      ],
+      "VER": [
+        "max_verstappen",
+        "red_bull"
+      ],
+      "BOR": [
+        "bortoleto",
+        "audi"
+      ],
+      "HAD": [
+        "hadjar",
+        "red_bull"
+      ],
+      "GAS": [
+        "gasly",
+        "alpine"
+      ],
+      "PER": [
+        "perez",
+        "cadillac"
+      ],
+      "ANT": [
+        "antonelli",
+        "mercedes"
+      ],
+      "ALO": [
+        "alonso",
+        "aston_martin"
+      ],
+      "LEC": [
+        "leclerc",
+        "ferrari"
+      ],
+      "STR": [
+        "stroll",
+        "aston_martin"
+      ],
+      "ALB": [
+        "albon",
+        "williams"
+      ],
+      "HUL": [
+        "hulkenberg",
+        "audi"
+      ],
+      "LAW": [
+        "lawson",
+        "rb"
+      ],
+      "LIN": [
+        "arvid_lindblad",
+        "rb"
+      ],
+      "COL": [
+        "colapinto",
+        "alpine"
+      ],
+      "HAM": [
+        "hamilton",
+        "ferrari"
+      ],
+      "CAM": [
+        "rafael_camara",
+        "haas"
+      ],
+      "SAI": [
+        "sainz",
+        "williams"
+      ],
+      "RUS": [
+        "russell",
+        "mercedes"
+      ],
+      "BOT": [
+        "bottas",
+        "cadillac"
+      ],
+      "PIA": [
+        "piastri",
+        "mclaren"
+      ],
+      "BEA": [
+        "bearman",
+        "haas"
+      ]
+    },
+    "practice": {
+      "NOR": [
+        84.902,
+        86.864
+      ],
+      "VER": [
+        85.155,
+        85.608
+      ],
+      "BOR": [
+        85.746,
+        87.521
+      ],
+      "HAD": [
+        85.344,
+        85.751
+      ],
+      "GAS": [
+        86.019,
+        86.927
+      ],
+      "PER": [
+        87.524,
+        88.293
+      ],
+      "ANT": [
+        85.296,
+        86.388
+      ],
+      "ALO": [
+        87.084,
+        88.161
+      ],
+      "LEC": [
+        85.472,
+        85.998
+      ],
+      "STR": [
+        87.359,
+        87.577
+      ],
+      "ALB": [
+        86.719,
+        89.353
+      ],
+      "HUL": [
+        85.972,
+        87.496
+      ],
+      "LAW": [
+        85.967,
+        88.415
+      ],
+      "LIN": [
+        85.631,
+        86.621
+      ],
+      "COL": [
+        86.359,
+        87.304
+      ],
+      "HAM": [
+        85.365,
+        86.749
+      ],
+      "CAM": [
+        86.907,
+        88.053
+      ],
+      "SAI": [
+        86.436,
+        88.974
+      ],
+      "RUS": [
+        85.062,
+        86.333
+      ],
+      "BOT": [
+        87.461,
+        88.577
+      ],
+      "PIA": [
+        85.104,
+        85.665
+      ],
+      "BEA": [
+        86.462,
+        87.216
+      ]
+    },
+    "practice_end": "2026-12-05T11:30:00+00:00",
+    "sprint": [],
+    "sprint_end": null,
+    "quali_start": "2026-12-05T14:00:00+00:00",
+    "quali_end": "2026-12-05T15:00:00+00:00",
+    "qualifying": [
+      "HAD",
+      "ANT",
+      "RUS",
+      "VER",
+      "PIA",
+      "HAM",
+      "NOR",
+      "LEC",
+      "LIN",
+      "LAW",
+      "GAS",
+      "HUL",
+      "COL",
+      "BEA",
+      "SAI",
+      "BOR",
+      "ALB",
+      "CAM",
+      "ALO",
+      "STR",
+      "BOT",
+      "PER"
+    ],
+    "grid": [
+      "HAD",
+      "ANT",
+      "RUS",
+      "VER",
+      "PIA",
+      "HAM",
+      "NOR",
+      "LEC",
+      "LIN",
+      "LAW",
+      "GAS",
+      "HUL",
+      "COL",
+      "BEA",
+      "SAI",
+      "BOR",
+      "ALB",
+      "CAM",
+      "ALO",
+      "STR",
+      "BOT",
+      "PER"
+    ],
+    "published": "2026-12-06T12:00:00+00:00",
+    "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_final_starting_grid.pdf",
+    "sessions": [
+      11431,
+      11432
+    ],
+    "updates": [
+      {
+        "issued": "2026-12-06T11:51:00+00:00",
+        "title": "Doc 47 - Parts and Parameters been replaced and or changed during Parc Ferme",
+        "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_parts_and_parameters_been_replaced_and_or_changed_during_parc_ferme.pdf"
+      },
+      {
+        "issued": "2026-12-05T18:35:00+00:00",
+        "title": "Doc 43 - Final Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_final_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-12-05T15:20:00+00:00",
+        "title": "Doc 37 - Provisional Qualifying Classification",
+        "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_provisional_qualifying_classification.pdf"
+      },
+      {
+        "issued": "2026-12-04T07:00:00+00:00",
+        "title": "Doc 14 - Car Presentation Submissions",
+        "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_car_presentation_submissions.pdf"
+      },
+      {
+        "issued": "2026-12-04T05:43:00+00:00",
+        "title": "Doc 10 - PU Elements used per Driver up to now",
+        "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_pu_elements_used_per_driver_up_to_now.pdf"
+      },
+      {
+        "issued": "2026-12-03T15:30:00+00:00",
+        "title": "Doc 9 - Power Unit Information V2",
+        "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_power_unit_information_v2.pdf"
+      },
+      {
+        "issued": "2026-12-03T06:58:00+00:00",
+        "title": "Doc 5 - Power Unit Information",
+        "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_power_unit_information.pdf"
+      }
+    ]
+  }
+]

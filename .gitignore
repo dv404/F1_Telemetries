@@ -1,5 +1,4 @@
 # Python / uv environments
-/F1_telemetry/
 .venv/
 venv/
 __pycache__/
@@ -12,7 +11,23 @@ build/
 
 # Caches & OS files
 fastf1_cache/
-catboost_info/
 *.cache
 .DS_Store
-AUDIT_CHECKLIST.md
+
+# Race workstation runtime and private configuration
+/.runtime/
+/.env
+.env.*
+!.env.example
+*.log
+.coverage*
+htmlcov/
+.ruff_cache/
+.mypy_cache/
+*.pem
+*.key
+*.p12
+node_modules/
+
+# Local learning and engineering guides
+/docs/
